@@ -28,10 +28,10 @@ button{font:inherit;color:inherit;cursor:pointer}
   </div>
 
   <!-- Tuner: one seamless full-width light bar, centred changing note letter -->
-  <button aria-label="Tuner, note A" style="width:100%;height:44px;flex:none;box-sizing:border-box;border:0;border-bottom:1px solid #292c29;background:#000;padding:0 8px;display:flex;align-items:center;gap:6px">
-    <span aria-hidden="true" style="flex:1 1 0;min-width:0;height:8px;border-radius:4px;background:linear-gradient(90deg,#292c29 0%,#42fb63 100%)"></span>
-    <span aria-live="polite" style="flex:none;width:36px;text-align:center;color:#ffffff;font-size:20px;font-weight:700;line-height:1">A</span>
-    <span aria-hidden="true" style="flex:1 1 0;min-width:0;height:8px;border-radius:4px;background:linear-gradient(90deg,#42fb63 0%,#292c29 100%)"></span>
+  <button aria-label="Tuner, note A" style="width:100%;height:40px;flex:none;box-sizing:border-box;border:0;background:#000;padding:0 12px;display:flex;align-items:center;gap:10px">
+    <span aria-hidden="true" style="flex:1 1 0;min-width:0;height:4px;border-radius:4px;background:linear-gradient(90deg,rgba(66,251,99,0) 0%,rgba(66,251,99,.18) 45%,#42fb63 100%)"></span>
+    <span aria-live="polite" style="flex:none;width:28px;text-align:center;color:#ffffff;font-size:18px;font-weight:600;line-height:1">A</span>
+    <span aria-hidden="true" style="flex:1 1 0;min-width:0;height:4px;border-radius:4px;background:linear-gradient(270deg,rgba(66,251,99,0) 0%,rgba(66,251,99,.18) 45%,#42fb63 100%)"></span>
   </button>
 
   <!-- Body: grid zone and panel zone are always the same size -->
@@ -39,7 +39,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 
     <!-- GRID ZONE: same outer box as the panel zone; padding and hairline live on the inner wrapper -->
     <div style="flex:1 1 0;min-width:0;min-height:0;box-sizing:border-box;display:flex;flex-direction:column;box-shadow:inset 0 -1px 0 #292c29">
-      <div style="flex:1;min-height:0;box-sizing:border-box;padding:8px 8px 0;display:flex;flex-direction:column;justify-content:center">
+      <div style="position:relative;flex:1;min-height:0;box-sizing:border-box;padding:4px 8px 0;display:flex;flex-direction:column;justify-content:center">
       <div style="flex:none;display:flex;gap:4px">
         <div style="flex:none;width:44px;display:flex;flex-direction:column">
           
@@ -2644,8 +2644,8 @@ button{font:inherit;color:inherit;cursor:pointer}
       </div>
 
       
-        <div aria-hidden="true" style="flex:none;height:14px;margin:0 48px;display:flex;align-items:center">
-          <div style="width:100%;height:4px;background:#292c29;position:relative"><div style="position:absolute;left:0%;top:0;height:4px;width:72%;background:#8f9092"></div></div>
+        <div aria-hidden="true" style="position:absolute;left:48px;right:48px;bottom:0;height:4px;background:#292c29">
+          <div style="position:absolute;left:0%;top:0;height:4px;width:72%;background:#8f9092"></div>
         </div>
       
       </div>
@@ -2682,10 +2682,10 @@ button{font:inherit;color:inherit;cursor:pointer}
           <div style="flex:1;min-height:0;overflow-y:auto">
             <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(190px,1fr));height:100%;min-height:calc(190px * 2 + 8px);gap:8px">
               
-                <button aria-label="Gain, 6.2" style="height:190px;min-width:0;box-sizing:border-box;border:0;box-shadow:inset 0 0 0 2px transparent;border-radius:8px;background:#181c18;padding:5px 2px 4px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
+                <button aria-label="Gain, 6.2" style="min-height:190px;min-width:0;box-sizing:border-box;border:0;box-shadow:inset 0 0 0 2px transparent;border-radius:8px;background:#181c18;padding:5px 2px 4px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
                   <span style="font-size:10px;line-height:12px;color:#949694;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;padding:0 10px">Gain</span>
                   
-                    <svg viewBox="0 0 72 72" width="100" height="100" aria-hidden="true" style="display:block;flex:none">
+                    <svg viewBox="0 0 72 72" width="100" height="100" aria-hidden="true" style="display:block;flex:none;margin:auto 0">
                       <path d="M14.43 57.57 A30.5 30.5 0 1 1 57.57 57.57" fill="none" stroke="#212021" stroke-width="3"></path>
                       <path d="M12.98 59.02 A32.55 32.55 0 0 1 53.44 8.52" fill="none" stroke="#ff2421" stroke-width="3.9"></path>
                       <circle cx="36" cy="36" r="21.2" fill="#212421"></circle>
@@ -2698,10 +2698,10 @@ button{font:inherit;color:inherit;cursor:pointer}
                   <span style="position:absolute;right:4px;top:3px;font-size:10px;font-weight:700;color:#ff2421">A</span>
                 </button>
               
-                <button aria-label="Bass, 5.0" style="height:190px;min-width:0;box-sizing:border-box;border:0;box-shadow:inset 0 0 0 2px transparent;border-radius:8px;background:#181c18;padding:5px 2px 4px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
+                <button aria-label="Bass, 5.0" style="min-height:190px;min-width:0;box-sizing:border-box;border:0;box-shadow:inset 0 0 0 2px transparent;border-radius:8px;background:#181c18;padding:5px 2px 4px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
                   <span style="font-size:10px;line-height:12px;color:#949694;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;padding:0 10px">Bass</span>
                   
-                    <svg viewBox="0 0 72 72" width="100" height="100" aria-hidden="true" style="display:block;flex:none">
+                    <svg viewBox="0 0 72 72" width="100" height="100" aria-hidden="true" style="display:block;flex:none;margin:auto 0">
                       <path d="M14.43 57.57 A30.5 30.5 0 1 1 57.57 57.57" fill="none" stroke="#212021" stroke-width="3"></path>
                       <path d="M12.98 59.02 A32.55 32.55 0 0 1 36 3.45" fill="none" stroke="#ff2421" stroke-width="3.9"></path>
                       <circle cx="36" cy="36" r="21.2" fill="#212421"></circle>
@@ -2714,10 +2714,10 @@ button{font:inherit;color:inherit;cursor:pointer}
                   <span style="position:absolute;right:4px;top:3px;font-size:10px;font-weight:700;color:#ff2421">B</span>
                 </button>
               
-                <button aria-label="Mid, 5.0" style="height:190px;min-width:0;box-sizing:border-box;border:0;box-shadow:inset 0 0 0 2px transparent;border-radius:8px;background:#181c18;padding:5px 2px 4px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
+                <button aria-label="Mid, 5.0" style="min-height:190px;min-width:0;box-sizing:border-box;border:0;box-shadow:inset 0 0 0 2px transparent;border-radius:8px;background:#181c18;padding:5px 2px 4px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
                   <span style="font-size:10px;line-height:12px;color:#949694;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;padding:0 10px">Mid</span>
                   
-                    <svg viewBox="0 0 72 72" width="100" height="100" aria-hidden="true" style="display:block;flex:none">
+                    <svg viewBox="0 0 72 72" width="100" height="100" aria-hidden="true" style="display:block;flex:none;margin:auto 0">
                       <path d="M14.43 57.57 A30.5 30.5 0 1 1 57.57 57.57" fill="none" stroke="#212021" stroke-width="3"></path>
                       <path d="M12.98 59.02 A32.55 32.55 0 0 1 36 3.45" fill="none" stroke="#ff2421" stroke-width="3.9"></path>
                       <circle cx="36" cy="36" r="21.2" fill="#212421"></circle>
@@ -2730,10 +2730,10 @@ button{font:inherit;color:inherit;cursor:pointer}
                   <span style="position:absolute;right:4px;top:3px;font-size:10px;font-weight:700;color:#ff2421">C</span>
                 </button>
               
-                <button aria-label="Treble, 7.0" style="height:190px;min-width:0;box-sizing:border-box;border:0;box-shadow:inset 0 0 0 2px transparent;border-radius:8px;background:#181c18;padding:5px 2px 4px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
+                <button aria-label="Treble, 7.0" style="min-height:190px;min-width:0;box-sizing:border-box;border:0;box-shadow:inset 0 0 0 2px transparent;border-radius:8px;background:#181c18;padding:5px 2px 4px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
                   <span style="font-size:10px;line-height:12px;color:#949694;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;padding:0 10px">Treble</span>
                   
-                    <svg viewBox="0 0 72 72" width="100" height="100" aria-hidden="true" style="display:block;flex:none">
+                    <svg viewBox="0 0 72 72" width="100" height="100" aria-hidden="true" style="display:block;flex:none;margin:auto 0">
                       <path d="M14.43 57.57 A30.5 30.5 0 1 1 57.57 57.57" fill="none" stroke="#212021" stroke-width="3"></path>
                       <path d="M12.98 59.02 A32.55 32.55 0 1 1 62.33 16.87" fill="none" stroke="#ff2421" stroke-width="3.9"></path>
                       <circle cx="36" cy="36" r="21.2" fill="#212421"></circle>
@@ -2746,10 +2746,10 @@ button{font:inherit;color:inherit;cursor:pointer}
                   <span style="position:absolute;right:4px;top:3px;font-size:10px;font-weight:700;color:#ff2421">D</span>
                 </button>
               
-                <button aria-label="Presence, 4.0" style="height:190px;min-width:0;box-sizing:border-box;border:0;box-shadow:inset 0 0 0 2px transparent;border-radius:8px;background:#181c18;padding:5px 2px 4px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
+                <button aria-label="Presence, 4.0" style="min-height:190px;min-width:0;box-sizing:border-box;border:0;box-shadow:inset 0 0 0 2px transparent;border-radius:8px;background:#181c18;padding:5px 2px 4px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
                   <span style="font-size:10px;line-height:12px;color:#949694;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;padding:0 10px">Presence</span>
                   
-                    <svg viewBox="0 0 72 72" width="100" height="100" aria-hidden="true" style="display:block;flex:none">
+                    <svg viewBox="0 0 72 72" width="100" height="100" aria-hidden="true" style="display:block;flex:none;margin:auto 0">
                       <path d="M14.43 57.57 A30.5 30.5 0 1 1 57.57 57.57" fill="none" stroke="#212021" stroke-width="3"></path>
                       <path d="M12.98 59.02 A32.55 32.55 0 0 1 21.22 7" fill="none" stroke="#ff2421" stroke-width="3.9"></path>
                       <circle cx="36" cy="36" r="21.2" fill="#212421"></circle>
@@ -2762,10 +2762,10 @@ button{font:inherit;color:inherit;cursor:pointer}
                   <span style="position:absolute;right:4px;top:3px;font-size:10px;font-weight:700;color:#ff2421">E</span>
                 </button>
               
-                <button aria-label="Level, 5.5" style="height:190px;min-width:0;box-sizing:border-box;border:0;box-shadow:inset 0 0 0 2px transparent;border-radius:8px;background:#181c18;padding:5px 2px 4px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
+                <button aria-label="Level, 5.5" style="min-height:190px;min-width:0;box-sizing:border-box;border:0;box-shadow:inset 0 0 0 2px transparent;border-radius:8px;background:#181c18;padding:5px 2px 4px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
                   <span style="font-size:10px;line-height:12px;color:#949694;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;padding:0 10px">Level</span>
                   
-                    <svg viewBox="0 0 72 72" width="100" height="100" aria-hidden="true" style="display:block;flex:none">
+                    <svg viewBox="0 0 72 72" width="100" height="100" aria-hidden="true" style="display:block;flex:none;margin:auto 0">
                       <path d="M14.43 57.57 A30.5 30.5 0 1 1 57.57 57.57" fill="none" stroke="#212021" stroke-width="3"></path>
                       <path d="M12.98 59.02 A32.55 32.55 0 0 1 43.6 4.35" fill="none" stroke="#ff2421" stroke-width="3.9"></path>
                       <circle cx="36" cy="36" r="21.2" fill="#212421"></circle>
@@ -2778,20 +2778,20 @@ button{font:inherit;color:inherit;cursor:pointer}
                   <span style="position:absolute;right:4px;top:3px;font-size:10px;font-weight:700;color:#ff2421">F</span>
                 </button>
               
-                <button aria-label="Bright, On" style="height:190px;min-width:0;box-sizing:border-box;border:0;box-shadow:inset 0 0 0 2px transparent;border-radius:8px;background:#181c18;padding:5px 2px 4px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
+                <button aria-label="Bright, On" style="min-height:190px;min-width:0;box-sizing:border-box;border:0;box-shadow:inset 0 0 0 2px transparent;border-radius:8px;background:#181c18;padding:5px 2px 4px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
                   <span style="font-size:10px;line-height:12px;color:#949694;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;padding:0 10px">Bright</span>
                   
                   
-                    <svg viewBox="0 0 22 46" width="34" height="72" aria-hidden="true" style="display:block;flex:none"><rect width="22" height="46" rx="9.4" fill="#101010"></rect><circle cx="11" cy="11" r="7.49" fill="none" stroke="#ff2421" stroke-width="2.83"></circle></svg>
+                    <svg viewBox="0 0 22 46" width="34" height="72" aria-hidden="true" style="display:block;flex:none;margin:auto 0"><rect width="22" height="46" rx="9.4" fill="#101010"></rect><circle cx="11" cy="11" r="7.49" fill="none" stroke="#ff2421" stroke-width="2.83"></circle></svg>
                   
                   <span style="font-size:12px;line-height:14px;font-weight:700">On</span>
                   <span style="position:absolute;right:4px;top:3px;font-size:10px;font-weight:700;color:#ff2421">G</span>
                 </button>
               
-                <button aria-label="Depth, 3.5" style="height:190px;min-width:0;box-sizing:border-box;border:0;box-shadow:inset 0 0 0 2px transparent;border-radius:8px;background:#181c18;padding:5px 2px 4px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
+                <button aria-label="Depth, 3.5" style="min-height:190px;min-width:0;box-sizing:border-box;border:0;box-shadow:inset 0 0 0 2px transparent;border-radius:8px;background:#181c18;padding:5px 2px 4px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
                   <span style="font-size:10px;line-height:12px;color:#949694;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;padding:0 10px">Depth</span>
                   
-                    <svg viewBox="0 0 72 72" width="100" height="100" aria-hidden="true" style="display:block;flex:none">
+                    <svg viewBox="0 0 72 72" width="100" height="100" aria-hidden="true" style="display:block;flex:none;margin:auto 0">
                       <path d="M14.43 57.57 A30.5 30.5 0 1 1 57.57 57.57" fill="none" stroke="#212021" stroke-width="3"></path>
                       <path d="M12.98 59.02 A32.55 32.55 0 0 1 14.86 11.25" fill="none" stroke="#ff2421" stroke-width="3.9"></path>
                       <circle cx="36" cy="36" r="21.2" fill="#212421"></circle>

@@ -28,10 +28,10 @@ button{font:inherit;color:inherit;cursor:pointer}
   </div>
 
   <!-- Tuner: one seamless full-width light bar, centred changing note letter -->
-  <button aria-label="Tuner, note A" style="width:100%;height:44px;flex:none;box-sizing:border-box;border:0;border-bottom:1px solid #292c29;background:#000;padding:0 8px;display:flex;align-items:center;gap:6px">
-    <span aria-hidden="true" style="flex:1 1 0;min-width:0;height:8px;border-radius:4px;background:linear-gradient(90deg,#292c29 0%,#42fb63 100%)"></span>
-    <span aria-live="polite" style="flex:none;width:36px;text-align:center;color:#ffffff;font-size:20px;font-weight:700;line-height:1">A</span>
-    <span aria-hidden="true" style="flex:1 1 0;min-width:0;height:8px;border-radius:4px;background:linear-gradient(90deg,#42fb63 0%,#292c29 100%)"></span>
+  <button aria-label="Tuner, note A" style="width:100%;height:40px;flex:none;box-sizing:border-box;border:0;background:#000;padding:0 12px;display:flex;align-items:center;gap:10px">
+    <span aria-hidden="true" style="flex:1 1 0;min-width:0;height:4px;border-radius:4px;background:linear-gradient(90deg,rgba(66,251,99,0) 0%,rgba(66,251,99,.18) 45%,#42fb63 100%)"></span>
+    <span aria-live="polite" style="flex:none;width:28px;text-align:center;color:#ffffff;font-size:18px;font-weight:600;line-height:1">A</span>
+    <span aria-hidden="true" style="flex:1 1 0;min-width:0;height:4px;border-radius:4px;background:linear-gradient(270deg,rgba(66,251,99,0) 0%,rgba(66,251,99,.18) 45%,#42fb63 100%)"></span>
   </button>
 
   <!-- Body: grid zone and panel zone are always the same size -->
@@ -39,7 +39,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 
     <!-- GRID ZONE: same outer box as the panel zone; padding and hairline live on the inner wrapper -->
     <div style="flex:1 1 0;min-width:0;min-height:0;box-sizing:border-box;display:flex;flex-direction:column;box-shadow:inset 0 -1px 0 #292c29">
-      <div style="flex:1;min-height:0;box-sizing:border-box;padding:8px 8px 0;display:flex;flex-direction:column;justify-content:center">
+      <div style="position:relative;flex:1;min-height:0;box-sizing:border-box;padding:4px 8px 0;display:flex;flex-direction:column;justify-content:center">
       <div style="flex:none;display:flex;gap:4px">
         <div style="flex:none;width:44px;display:flex;flex-direction:column">
           
@@ -2644,8 +2644,8 @@ button{font:inherit;color:inherit;cursor:pointer}
       </div>
 
       
-        <div aria-hidden="true" style="flex:none;height:14px;margin:0 48px;display:flex;align-items:center">
-          <div style="width:100%;height:4px;background:#292c29;position:relative"><div style="position:absolute;left:0%;top:0;height:4px;width:72%;background:#8f9092"></div></div>
+        <div aria-hidden="true" style="position:absolute;left:48px;right:48px;bottom:0;height:4px;background:#292c29">
+          <div style="position:absolute;left:0%;top:0;height:4px;width:72%;background:#8f9092"></div>
         </div>
       
       </div>
@@ -2655,7 +2655,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     <div style="flex:1 1 0;min-width:0;min-height:0;box-sizing:border-box;display:flex;flex-direction:column;background:#000">
 
       
-        <div style="flex:1;min-height:0;box-sizing:border-box;padding:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px">
+        <div style="flex:1;min-height:0;box-sizing:border-box;padding:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px">
           <div role="tablist" aria-label="Footswitch type" style="flex:none;align-self:stretch;margin:0 4px;height:44px;border-radius:8px;overflow:hidden;display:flex;gap:2px">
             
               <button role="tab" aria-label="Footswitch type: PRESET" style="flex:1;min-width:0;border:0;background:#42fb63;color:#000;padding:0;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;letter-spacing:.04em">PRESET</button>
@@ -2665,58 +2665,58 @@ button{font:inherit;color:inherit;cursor:pointer}
               <button role="tab" aria-label="Footswitch type: STOMP" style="flex:1;min-width:0;border:0;background:#292c29;color:#fff;padding:0;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;letter-spacing:.04em">STOMP</button>
             
           </div>
-          <div style="display:grid;grid-template-columns:repeat(4,195px);grid-auto-rows:195px;gap:8px;justify-content:center">
+          <div style="display:grid;grid-template-columns:repeat(4,191px);grid-auto-rows:191px;gap:8px;justify-content:center">
             
-              <button aria-label="Preset A, Clean" style="width:195px;height:195px;min-width:0;box-sizing:border-box;border:0;border-radius:20px;background:#181c18;color:#fff;position:relative;padding:0;overflow:hidden;text-align:left;font-size:20px;font-weight:500">
+              <button aria-label="Preset A, Clean" style="width:191px;height:191px;min-width:0;box-sizing:border-box;border:0;border-radius:19px;background:#181c18;color:#fff;position:relative;padding:0;overflow:hidden;text-align:left;font-size:20px;font-weight:500">
                 <span aria-hidden="true" style="display:none"></span>
                 <span style="position:absolute;left:8px;top:6px;font-size:12px;line-height:14px;font-weight:700;color:#42fb63">A</span>
                 
                 <span style="position:absolute;left:8px;right:4px;bottom:8px;line-height:1.15">Clean</span>
               </button>
             
-              <button aria-label="Preset B, Crunch, active" style="width:195px;height:195px;min-width:0;box-sizing:border-box;border:0;border-radius:20px;background:#0875e7;color:#000;position:relative;padding:0;overflow:hidden;text-align:left;font-size:20px;font-weight:500">
+              <button aria-label="Preset B, Crunch, active" style="width:191px;height:191px;min-width:0;box-sizing:border-box;border:0;border-radius:19px;background:#0875e7;color:#000;position:relative;padding:0;overflow:hidden;text-align:left;font-size:20px;font-weight:500">
                 <span aria-hidden="true" style="display:none"></span>
                 <span style="position:absolute;left:8px;top:6px;font-size:12px;line-height:14px;font-weight:700;color:#000">B</span>
                 
                 <span style="position:absolute;left:8px;right:4px;bottom:8px;line-height:1.15">Crunch</span>
               </button>
             
-              <button aria-label="Preset C, Lead" style="width:195px;height:195px;min-width:0;box-sizing:border-box;border:0;border-radius:20px;background:#181c18;color:#fff;position:relative;padding:0;overflow:hidden;text-align:left;font-size:20px;font-weight:500">
+              <button aria-label="Preset C, Lead" style="width:191px;height:191px;min-width:0;box-sizing:border-box;border:0;border-radius:19px;background:#181c18;color:#fff;position:relative;padding:0;overflow:hidden;text-align:left;font-size:20px;font-weight:500">
                 <span aria-hidden="true" style="display:none"></span>
                 <span style="position:absolute;left:8px;top:6px;font-size:12px;line-height:14px;font-weight:700;color:#ff7100">C</span>
                 
                 <span style="position:absolute;left:8px;right:4px;bottom:8px;line-height:1.15">Lead</span>
               </button>
             
-              <button aria-label="Preset D, Chime" style="width:195px;height:195px;min-width:0;box-sizing:border-box;border:0;border-radius:20px;background:#181c18;color:#fff;position:relative;padding:0;overflow:hidden;text-align:left;font-size:20px;font-weight:500">
+              <button aria-label="Preset D, Chime" style="width:191px;height:191px;min-width:0;box-sizing:border-box;border:0;border-radius:19px;background:#181c18;color:#fff;position:relative;padding:0;overflow:hidden;text-align:left;font-size:20px;font-weight:500">
                 <span aria-hidden="true" style="display:none"></span>
                 <span style="position:absolute;left:8px;top:6px;font-size:12px;line-height:14px;font-weight:700;color:#ff00c6">D</span>
                 
                 <span style="position:absolute;left:8px;right:4px;bottom:8px;line-height:1.15">Chime</span>
               </button>
             
-              <button aria-label="Preset E, Funk" style="width:195px;height:195px;min-width:0;box-sizing:border-box;border:0;border-radius:20px;background:#181c18;color:#fff;position:relative;padding:0;overflow:hidden;text-align:left;font-size:20px;font-weight:500">
+              <button aria-label="Preset E, Funk" style="width:191px;height:191px;min-width:0;box-sizing:border-box;border:0;border-radius:19px;background:#181c18;color:#fff;position:relative;padding:0;overflow:hidden;text-align:left;font-size:20px;font-weight:500">
                 <span aria-hidden="true" style="display:none"></span>
                 <span style="position:absolute;left:8px;top:6px;font-size:12px;line-height:14px;font-weight:700;color:#84dbff">E</span>
                 
                 <span style="position:absolute;left:8px;right:4px;bottom:8px;line-height:1.15">Funk</span>
               </button>
             
-              <button aria-label="Preset F, Metal" style="width:195px;height:195px;min-width:0;box-sizing:border-box;border:0;border-radius:20px;background:#181c18;color:#fff;position:relative;padding:0;overflow:hidden;text-align:left;font-size:20px;font-weight:500">
+              <button aria-label="Preset F, Metal" style="width:191px;height:191px;min-width:0;box-sizing:border-box;border:0;border-radius:19px;background:#181c18;color:#fff;position:relative;padding:0;overflow:hidden;text-align:left;font-size:20px;font-weight:500">
                 <span aria-hidden="true" style="display:none"></span>
                 <span style="position:absolute;left:8px;top:6px;font-size:12px;line-height:14px;font-weight:700;color:#6b55ff">F</span>
                 
                 <span style="position:absolute;left:8px;right:4px;bottom:8px;line-height:1.15">Metal</span>
               </button>
             
-              <button aria-label="Preset G, Blues" style="width:195px;height:195px;min-width:0;box-sizing:border-box;border:0;border-radius:20px;background:#181c18;color:#fff;position:relative;padding:0;overflow:hidden;text-align:left;font-size:20px;font-weight:500">
+              <button aria-label="Preset G, Blues" style="width:191px;height:191px;min-width:0;box-sizing:border-box;border:0;border-radius:19px;background:#181c18;color:#fff;position:relative;padding:0;overflow:hidden;text-align:left;font-size:20px;font-weight:500">
                 <span aria-hidden="true" style="display:none"></span>
                 <span style="position:absolute;left:8px;top:6px;font-size:12px;line-height:14px;font-weight:700;color:#ffd331">G</span>
                 
                 <span style="position:absolute;left:8px;right:4px;bottom:8px;line-height:1.15">Blues</span>
               </button>
             
-              <button aria-label="Preset H, Jazz" style="width:195px;height:195px;min-width:0;box-sizing:border-box;border:0;border-radius:20px;background:#181c18;color:#fff;position:relative;padding:0;overflow:hidden;text-align:left;font-size:20px;font-weight:500">
+              <button aria-label="Preset H, Jazz" style="width:191px;height:191px;min-width:0;box-sizing:border-box;border:0;border-radius:19px;background:#181c18;color:#fff;position:relative;padding:0;overflow:hidden;text-align:left;font-size:20px;font-weight:500">
                 <span aria-hidden="true" style="display:none"></span>
                 <span style="position:absolute;left:8px;top:6px;font-size:12px;line-height:14px;font-weight:700;color:#ff2421">H</span>
                 

@@ -20,7 +20,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   </div>
 
   <!-- Preset bar -->
-  <div style="height:48px;flex:none;box-sizing:border-box;padding:0 8px;display:flex;align-items:center;gap:6px;border-bottom:1px solid #292c29">
+  <div style="height:46px;flex:none;box-sizing:border-box;padding:0 8px;display:flex;align-items:center;gap:6px;border-bottom:1px solid #292c29">
     <button aria-label="Scene A" style="width:44px;height:44px;flex:none;border:0;border-radius:8px;background:#ffd331;color:#000;font-size:18px;font-weight:700;padding:0">A</button>
     <button aria-label="Previous preset" style="width:40px;height:44px;flex:none;border:0;border-radius:8px;background:#181c18;padding:0;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M13 3L5 10l8 7z" fill="#fff"></path></svg></button>
     <button aria-label="Preset title, open Directory" style="flex:1;min-width:0;height:44px;border:0;background:transparent;color:#fff;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 2px;text-align:center">Preset title</button>
@@ -28,10 +28,10 @@ button{font:inherit;color:inherit;cursor:pointer}
   </div>
 
   <!-- Tuner: one seamless full-width light bar, centred changing note letter -->
-  <button aria-label="Tuner, note A" style="width:100%;height:28px;flex:none;box-sizing:border-box;border:0;border-bottom:1px solid #292c29;background:#000;padding:0 8px;display:flex;align-items:center;gap:6px">
-    <span aria-hidden="true" style="flex:1 1 0;min-width:0;height:6px;border-radius:4px;background:linear-gradient(90deg,#292c29 0%,#42fb63 100%)"></span>
-    <span aria-live="polite" style="flex:none;width:36px;text-align:center;color:#ffffff;font-size:16px;font-weight:700;line-height:1">A</span>
-    <span aria-hidden="true" style="flex:1 1 0;min-width:0;height:6px;border-radius:4px;background:linear-gradient(90deg,#42fb63 0%,#292c29 100%)"></span>
+  <button aria-label="Tuner, note A" style="width:100%;height:22px;flex:none;box-sizing:border-box;border:0;background:#000;padding:0 12px;display:flex;align-items:center;gap:10px">
+    <span aria-hidden="true" style="flex:1 1 0;min-width:0;height:2px;border-radius:2px;background:linear-gradient(90deg,rgba(66,251,99,0) 0%,rgba(66,251,99,.18) 45%,#42fb63 100%)"></span>
+    <span aria-live="polite" style="flex:none;width:28px;text-align:center;color:#ffffff;font-size:13px;font-weight:600;line-height:1">A</span>
+    <span aria-hidden="true" style="flex:1 1 0;min-width:0;height:2px;border-radius:2px;background:linear-gradient(270deg,rgba(66,251,99,0) 0%,rgba(66,251,99,.18) 45%,#42fb63 100%)"></span>
   </button>
 
   <!-- Body: grid zone and panel zone are always the same size -->
@@ -39,21 +39,21 @@ button{font:inherit;color:inherit;cursor:pointer}
 
     <!-- GRID ZONE: same outer box as the panel zone; padding and hairline live on the inner wrapper -->
     <div style="flex:1 1 0;min-width:0;min-height:0;box-sizing:border-box;display:flex;flex-direction:column;box-shadow:inset -1px 0 0 #292c29">
-      <div style="flex:1;min-height:0;box-sizing:border-box;padding:8px 8px 0;display:flex;flex-direction:column;justify-content:center">
+      <div style="position:relative;flex:1;min-height:0;box-sizing:border-box;padding:4px 8px 0;display:flex;flex-direction:column;justify-content:center">
       <div style="flex:none;display:flex;gap:4px">
         <div style="flex:none;width:44px;display:flex;flex-direction:column">
           
-            <div style="height:56px;flex:none;display:flex;align-items:stretch">
+            <div style="height:52px;flex:none;display:flex;align-items:stretch">
               
                 <button aria-label="Input route, lane 1" style="width:44px;border:0;border-radius:8px;background:#101010;color:#e6e6e6;font-size:10px;font-weight:700;line-height:1.2;padding:0">IN<br>1</button>
               
             </div>
           
-            <div style="height:24px;flex:none;display:flex;align-items:stretch">
+            <div style="height:20px;flex:none;display:flex;align-items:stretch">
               
             </div>
           
-            <div style="height:56px;flex:none;display:flex;align-items:stretch">
+            <div style="height:52px;flex:none;display:flex;align-items:stretch">
               
                 <button aria-label="Input route, lane 2" style="width:44px;border:0;border-radius:8px;background:#101010;color:#e6e6e6;font-size:10px;font-weight:700;line-height:1.2;padding:0">IN<br>2</button>
               
@@ -63,17 +63,17 @@ button{font:inherit;color:inherit;cursor:pointer}
               
             </div>
           
-            <div style="height:56px;flex:none;display:flex;align-items:stretch">
+            <div style="height:52px;flex:none;display:flex;align-items:stretch">
               
                 <button aria-label="Input route, lane 3" style="width:44px;border:0;border-radius:8px;background:#101010;color:#e6e6e6;font-size:10px;font-weight:700;line-height:1.2;padding:0">IN<br>3</button>
               
             </div>
           
-            <div style="height:24px;flex:none;display:flex;align-items:stretch">
+            <div style="height:20px;flex:none;display:flex;align-items:stretch">
               
             </div>
           
-            <div style="height:56px;flex:none;display:flex;align-items:stretch">
+            <div style="height:52px;flex:none;display:flex;align-items:stretch">
               
                 <button aria-label="Input route, lane 4" style="width:44px;border:0;border-radius:8px;background:#101010;color:#e6e6e6;font-size:10px;font-weight:700;line-height:1.2;padding:0">IN<br>4</button>
               
@@ -82,11 +82,11 @@ button{font:inherit;color:inherit;cursor:pointer}
         </div>
 
         <div style="flex:1;min-width:0;overflow:hidden">
-          <div style="width:644px;margin-left:0px;display:flex;flex-direction:column">
+          <div style="width:612px;margin-left:0px;display:flex;flex-direction:column">
             
-              <div style="height:56px;flex:none;display:flex;align-items:stretch">
+              <div style="height:52px;flex:none;display:flex;align-items:stretch">
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:52px;height:52px;flex:none;position:relative">
                     
                     
                     
@@ -96,7 +96,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 
                     
                     
-                      <button aria-label="Opto Comp, lane 1, span 1" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px solid #42fb63;border-radius:12px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">Opto Comp</button>
+                      <button aria-label="Opto Comp, lane 1, span 1" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px solid #42fb63;border-radius:11px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">Opto Comp</button>
                     
                     
                     
@@ -111,104 +111,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:56px;height:56px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                      <button aria-label="Tube Drive, lane 1, span 2" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px solid #ff7100;border-radius:12px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">Tube Drive</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
-                    
-                    
-                    
-                    <div aria-hidden="true" style="position:absolute;left:13px;width:2px;top:27px;bottom:0;background:#8f9092"></div>
-                    
-
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:56px;height:56px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                      <button aria-label="Brit 800, lane 1, span 3" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px solid #ff2421;border-radius:12px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">Brit 800</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
                     
                     
                     
@@ -230,7 +134,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:52px;height:52px;flex:none;position:relative">
                     
                     
                     
@@ -240,30 +144,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 
                     
                     
-                      <button aria-label="4x12 Cab, lane 1, span 4" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px solid #6b55ff;border-radius:12px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">4x12 Cab</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
-                    
-                    
-                    
-                    
-                    
-
-                    
+                      <button aria-label="Tube Drive, lane 1, span 2" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px solid #ff7100;border-radius:11px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">Tube Drive</button>
                     
                     
                     
@@ -278,37 +159,12 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
                     
                     
                     
-                    
-                    
-                    
-
-                    
-                    
-                      <button aria-label="Para EQ, lane 1, span 5" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px solid #0875e7;border-radius:12px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">Para EQ</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
-                    
-                    
-                    
-                    <div aria-hidden="true" style="position:absolute;left:13px;width:2px;top:27px;bottom:0;background:#8f9092"></div>
+                    <div aria-hidden="true" style="position:absolute;left:13px;width:2px;top:25px;bottom:0;background:#8f9092"></div>
                     
 
                     
@@ -326,7 +182,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:52px;height:52px;flex:none;position:relative">
                     
                     
                     
@@ -335,8 +191,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
 
                     
-                      <button aria-label="Empty, lane 1, span 6" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
                     
+                      <button aria-label="Brit 800, lane 1, span 3" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px solid #ff2421;border-radius:11px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">Brit 800</button>
                     
                     
                     
@@ -351,8 +207,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
                     
                     
                     
@@ -374,7 +230,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:52px;height:52px;flex:none;position:relative">
                     
                     
                     
@@ -384,30 +240,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 
                     
                     
-                      <button aria-label="Tape Delay, lane 1, span 7" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px solid #00ffde;border-radius:12px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">Tape Delay</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
-                    
-                    
-                    
-                    
-                    
-
-                    
+                      <button aria-label="4x12 Cab, lane 1, span 4" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px solid #6b55ff;border-radius:11px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">4x12 Cab</button>
                     
                     
                     
@@ -422,7 +255,16 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
                     
                     
                     
@@ -432,7 +274,165 @@ button{font:inherit;color:inherit;cursor:pointer}
 
                     
                     
-                      <button aria-label="Plate Verb, lane 1, span 8" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px solid #00ffde;border-radius:12px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">Plate Verb</button>
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:52px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                      <button aria-label="Para EQ, lane 1, span 5" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px solid #0875e7;border-radius:11px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">Para EQ</button>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
+                    
+                    
+                    
+                    <div aria-hidden="true" style="position:absolute;left:13px;width:2px;top:25px;bottom:0;background:#8f9092"></div>
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:52px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                      <button aria-label="Empty, lane 1, span 6" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:52px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                      <button aria-label="Tape Delay, lane 1, span 7" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px solid #00ffde;border-radius:11px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">Tape Delay</button>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:52px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                      <button aria-label="Plate Verb, lane 1, span 8" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px solid #00ffde;border-radius:11px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">Plate Verb</button>
                     
                     
                     
@@ -449,9 +449,9 @@ button{font:inherit;color:inherit;cursor:pointer}
                 
               </div>
             
-              <div style="height:24px;flex:none;display:flex;align-items:stretch">
+              <div style="height:20px;flex:none;display:flex;align-items:stretch">
                 
-                  <div style="width:56px;height:24px;flex:none;position:relative">
+                  <div style="width:52px;height:20px;flex:none;position:relative">
                     
                     
                     
@@ -474,7 +474,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:28px;height:24px;flex:none;position:relative">
+                  <div style="width:28px;height:20px;flex:none;position:relative">
                     
                     
                     
@@ -497,7 +497,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:24px;flex:none;position:relative">
+                  <div style="width:52px;height:20px;flex:none;position:relative">
                     
                     
                     
@@ -520,7 +520,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:28px;height:24px;flex:none;position:relative">
+                  <div style="width:28px;height:20px;flex:none;position:relative">
                     
                     
                     
@@ -541,59 +541,11 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
-                      <div aria-hidden="true" style="position:absolute;left:-8px;top:-10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center"><span style="width:24px;height:24px;box-sizing:border-box;border-radius:50%;border:2px dashed #4a4d4a"></span></div>
+                      <div aria-hidden="true" style="position:absolute;left:-8px;top:-12px;width:44px;height:44px;display:flex;align-items:center;justify-content:center"><span style="width:24px;height:24px;box-sizing:border-box;border-radius:50%;border:2px dashed #4a4d4a"></span></div>
                     
                   </div>
                 
-                  <div style="width:56px;height:24px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:24px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                      <div aria-hidden="true" style="position:absolute;left:-8px;top:-10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center"><span style="width:24px;height:24px;box-sizing:border-box;border-radius:50%;border:2px dashed #ff0452;background:#2a0a14"></span></div>
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:56px;height:24px;flex:none;position:relative">
+                  <div style="width:52px;height:20px;flex:none;position:relative">
                     
                     
                     
@@ -616,7 +568,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:28px;height:24px;flex:none;position:relative">
+                  <div style="width:28px;height:20px;flex:none;position:relative">
                     
                     
                     
@@ -635,13 +587,13 @@ button{font:inherit;color:inherit;cursor:pointer}
 
                     
                     
-                      <div aria-hidden="true" style="position:absolute;left:-8px;top:-10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center"><span style="width:24px;height:24px;box-sizing:border-box;border-radius:50%;border:2px dashed #ff0452;background:#2a0a14"></span></div>
+                      <div aria-hidden="true" style="position:absolute;left:-8px;top:-12px;width:44px;height:44px;display:flex;align-items:center;justify-content:center"><span style="width:24px;height:24px;box-sizing:border-box;border-radius:50%;border:2px dashed #ff0452;background:#2a0a14"></span></div>
                     
                     
                     
                   </div>
                 
-                  <div style="width:56px;height:24px;flex:none;position:relative">
+                  <div style="width:52px;height:20px;flex:none;position:relative">
                     
                     
                     
@@ -664,7 +616,55 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:28px;height:24px;flex:none;position:relative">
+                  <div style="width:28px;height:20px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                      <div aria-hidden="true" style="position:absolute;left:-8px;top:-12px;width:44px;height:44px;display:flex;align-items:center;justify-content:center"><span style="width:24px;height:24px;box-sizing:border-box;border-radius:50%;border:2px dashed #ff0452;background:#2a0a14"></span></div>
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:20px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:20px;flex:none;position:relative">
                     
                     
                     
@@ -682,7 +682,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
 
                     
-                      <button aria-label="Mix marker, after span 5" style="position:absolute;left:-8px;top:-10px;width:44px;height:44px;z-index:2;background:transparent;border:0;padding:0;display:flex;align-items:center;justify-content:center">
+                      <button aria-label="Mix marker, after span 5" style="position:absolute;left:-8px;top:-12px;width:44px;height:44px;z-index:2;background:transparent;border:0;padding:0;display:flex;align-items:center;justify-content:center">
                         <span style="width:24px;height:24px;box-sizing:border-box;border-radius:50%;background:#ff0452;box-shadow:none;color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center">M</span>
                       </button>
                     
@@ -691,7 +691,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:24px;flex:none;position:relative">
+                  <div style="width:52px;height:20px;flex:none;position:relative">
                     
                     
                     
@@ -714,7 +714,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:28px;height:24px;flex:none;position:relative">
+                  <div style="width:28px;height:20px;flex:none;position:relative">
                     
                     
                     
@@ -737,7 +737,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:24px;flex:none;position:relative">
+                  <div style="width:52px;height:20px;flex:none;position:relative">
                     
                     
                     
@@ -760,7 +760,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:28px;height:24px;flex:none;position:relative">
+                  <div style="width:28px;height:20px;flex:none;position:relative">
                     
                     
                     
@@ -783,7 +783,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:24px;flex:none;position:relative">
+                  <div style="width:52px;height:20px;flex:none;position:relative">
                     
                     
                     
@@ -808,9 +808,9 @@ button{font:inherit;color:inherit;cursor:pointer}
                 
               </div>
             
-              <div style="height:56px;flex:none;display:flex;align-items:stretch">
+              <div style="height:52px;flex:none;display:flex;align-items:stretch">
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:52px;height:52px;flex:none;position:relative">
                     
                     
                     
@@ -819,7 +819,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
 
                     
-                      <button aria-label="Empty, lane 2, span 1" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
+                      <button aria-label="Empty, lane 2, span 1" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
                     
                     
                     
@@ -835,247 +835,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:56px;height:56px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                      <button aria-label="Empty, lane 2, span 2" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    
-                    <div aria-hidden="true" style="position:absolute;left:13px;right:0;top:27px;height:2px;background:#8f9092"></div>
-                    
-                    <div aria-hidden="true" style="position:absolute;left:13px;width:2px;top:0;height:29px;background:#8f9092"></div>
-                    
-                    
-
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:56px;height:56px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                      <button aria-label="Dual Rec, lane 2, span 3" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px solid #ff2421;border-radius:12px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">Dual Rec</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:56px;height:56px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                      <button aria-label="2x12 Cab, lane 2, span 4" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px solid #6b55ff;border-radius:12px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">2x12 Cab</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:56px;height:56px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                      <button aria-label="Empty, lane 2, span 5" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    
-                    
-                    <div aria-hidden="true" style="position:absolute;left:0;width:15px;top:27px;height:2px;background:#8f9092"></div>
-                    <div aria-hidden="true" style="position:absolute;left:13px;width:2px;top:0;height:29px;background:#8f9092"></div>
-                    
-                    
-
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:56px;height:56px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                      <button aria-label="Empty, lane 2, span 6" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
+                  <div style="width:28px;height:52px;flex:none;position:relative">
                     
                     
                     
@@ -1098,7 +858,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:52px;height:52px;flex:none;position:relative">
                     
                     
                     
@@ -1107,30 +867,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
 
                     
-                      <button aria-label="Empty, lane 2, span 7" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
+                      <button aria-label="Empty, lane 2, span 2" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
                     
                     
                     
@@ -1146,7 +883,16 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    
+                    <div aria-hidden="true" style="position:absolute;left:13px;right:0;top:25px;height:2px;background:#8f9092"></div>
+                    
+                    <div aria-hidden="true" style="position:absolute;left:13px;width:2px;top:0;height:27px;background:#8f9092"></div>
+                    
+                    
+
+                    
+                    
                     
                     
                     
@@ -1155,7 +901,261 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
 
                     
-                      <button aria-label="Empty, lane 2, span 8" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:52px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                      <button aria-label="Dual Rec, lane 2, span 3" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px solid #ff2421;border-radius:11px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">Dual Rec</button>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:52px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                      <button aria-label="2x12 Cab, lane 2, span 4" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px solid #6b55ff;border-radius:11px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">2x12 Cab</button>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:52px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                      <button aria-label="Empty, lane 2, span 5" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    
+                    
+                    <div aria-hidden="true" style="position:absolute;left:0;width:15px;top:25px;height:2px;background:#8f9092"></div>
+                    <div aria-hidden="true" style="position:absolute;left:13px;width:2px;top:0;height:27px;background:#8f9092"></div>
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:52px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                      <button aria-label="Empty, lane 2, span 6" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:52px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                      <button aria-label="Empty, lane 2, span 7" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:52px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                      <button aria-label="Empty, lane 2, span 8" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
                     
                     
                     
@@ -1175,7 +1175,7 @@ button{font:inherit;color:inherit;cursor:pointer}
             
               <div style="height:8px;flex:none;display:flex;align-items:stretch">
                 
-                  <div style="width:56px;height:8px;flex:none;position:relative">
+                  <div style="width:52px;height:8px;flex:none;position:relative">
                     
                     
                     
@@ -1221,7 +1221,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:8px;flex:none;position:relative">
+                  <div style="width:52px;height:8px;flex:none;position:relative">
                     
                     
                     
@@ -1267,7 +1267,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:8px;flex:none;position:relative">
+                  <div style="width:52px;height:8px;flex:none;position:relative">
                     
                     
                     
@@ -1313,7 +1313,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:8px;flex:none;position:relative">
+                  <div style="width:52px;height:8px;flex:none;position:relative">
                     
                     
                     
@@ -1359,7 +1359,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:8px;flex:none;position:relative">
+                  <div style="width:52px;height:8px;flex:none;position:relative">
                     
                     
                     
@@ -1405,7 +1405,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:8px;flex:none;position:relative">
+                  <div style="width:52px;height:8px;flex:none;position:relative">
                     
                     
                     
@@ -1451,7 +1451,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:8px;flex:none;position:relative">
+                  <div style="width:52px;height:8px;flex:none;position:relative">
                     
                     
                     
@@ -1497,7 +1497,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:8px;flex:none;position:relative">
+                  <div style="width:52px;height:8px;flex:none;position:relative">
                     
                     
                     
@@ -1522,9 +1522,9 @@ button{font:inherit;color:inherit;cursor:pointer}
                 
               </div>
             
-              <div style="height:56px;flex:none;display:flex;align-items:stretch">
+              <div style="height:52px;flex:none;display:flex;align-items:stretch">
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:52px;height:52px;flex:none;position:relative">
                     
                     
                     
@@ -1534,7 +1534,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 
                     
                     
-                      <button aria-label="Cry Wah, lane 3, span 1" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px solid #949694;border-radius:12px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">Cry Wah</button>
+                      <button aria-label="Cry Wah, lane 3, span 1" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px solid #949694;border-radius:11px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">Cry Wah</button>
                     
                     
                     
@@ -1549,56 +1549,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:56px;height:56px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                      <button aria-label="Empty, lane 3, span 2" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
                     
                     
                     
@@ -1620,7 +1572,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:52px;height:52px;flex:none;position:relative">
                     
                     
                     
@@ -1629,30 +1581,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
 
                     
-                      <button aria-label="Empty, lane 3, span 3" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
-                    
-                    
-                    
-                    
-                    
-
+                      <button aria-label="Empty, lane 3, span 2" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
                     
                     
                     
@@ -1668,33 +1597,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                      <button aria-label="Empty, lane 3, span 4" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
                     
                     
                     
@@ -1716,7 +1620,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:52px;height:52px;flex:none;position:relative">
                     
                     
                     
@@ -1725,30 +1629,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
 
                     
-                      <button aria-label="Empty, lane 3, span 5" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
-                    
-                    
-                    
-                    
-                    
-
+                      <button aria-label="Empty, lane 3, span 3" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
                     
                     
                     
@@ -1764,33 +1645,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                      <button aria-label="Empty, lane 3, span 6" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
                     
                     
                     
@@ -1812,7 +1668,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:52px;height:52px;flex:none;position:relative">
                     
                     
                     
@@ -1821,30 +1677,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
 
                     
-                      <button aria-label="Empty, lane 3, span 7" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
-                    
-                    
-                    
-                    
-                    
-
+                      <button aria-label="Empty, lane 3, span 4" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
                     
                     
                     
@@ -1860,37 +1693,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                      <button aria-label="Empty, lane 3, span 8" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-              </div>
-            
-              <div style="height:24px;flex:none;display:flex;align-items:stretch">
-                
-                  <div style="width:56px;height:24px;flex:none;position:relative">
-                    
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
                     
                     
                     
@@ -1912,8 +1716,33 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:28px;height:24px;flex:none;position:relative">
+                  <div style="width:52px;height:52px;flex:none;position:relative">
                     
+                    
+                    
+                    
+                    
+                    
+
+                    
+                      <button aria-label="Empty, lane 3, span 5" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
                     
                     
                     
@@ -1935,8 +1764,33 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:24px;flex:none;position:relative">
+                  <div style="width:52px;height:52px;flex:none;position:relative">
                     
+                    
+                    
+                    
+                    
+                    
+
+                    
+                      <button aria-label="Empty, lane 3, span 6" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
                     
                     
                     
@@ -1958,8 +1812,33 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:28px;height:24px;flex:none;position:relative">
+                  <div style="width:52px;height:52px;flex:none;position:relative">
                     
+                    
+                    
+                    
+                    
+                    
+
+                    
+                      <button aria-label="Empty, lane 3, span 7" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
                     
                     
                     
@@ -1981,7 +1860,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:24px;flex:none;position:relative">
+                  <div style="width:52px;height:52px;flex:none;position:relative">
                     
                     
                     
@@ -1990,235 +1869,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
 
                     
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:24px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:56px;height:24px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:24px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:56px;height:24px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:24px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:56px;height:24px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:24px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:56px;height:24px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:24px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:56px;height:24px;flex:none;position:relative">
-                    
-                    
-                    
-                    
-                    
-                    
-
+                      <button aria-label="Empty, lane 3, span 8" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
                     
                     
                     
@@ -2236,35 +1887,10 @@ button{font:inherit;color:inherit;cursor:pointer}
                 
               </div>
             
-              <div style="height:56px;flex:none;display:flex;align-items:stretch">
+              <div style="height:20px;flex:none;display:flex;align-items:stretch">
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:52px;height:20px;flex:none;position:relative">
                     
-                    
-                    
-                    
-                    
-                    
-
-                    
-                      <button aria-label="Empty, lane 4, span 1" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
                     
                     
                     
@@ -2286,33 +1912,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:28px;height:20px;flex:none;position:relative">
                     
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                      <button aria-label="Oct Pitch, lane 4, span 2" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px solid #ffd331;border-radius:12px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">Oct Pitch</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
                     
                     
                     
@@ -2334,33 +1935,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:52px;height:20px;flex:none;position:relative">
                     
-                    
-                    
-                    
-                    
-                    
-
-                    
-                      <button aria-label="Empty, lane 4, span 3" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
                     
                     
                     
@@ -2382,33 +1958,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:28px;height:20px;flex:none;position:relative">
                     
-                    
-                    
-                    
-                    
-                    
-
-                    
-                      <button aria-label="Empty, lane 4, span 4" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
                     
                     
                     
@@ -2430,33 +1981,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:52px;height:20px;flex:none;position:relative">
                     
-                    
-                    
-                    
-                    
-                    
-
-                    
-                      <button aria-label="Empty, lane 4, span 5" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
                     
                     
                     
@@ -2478,33 +2004,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:28px;height:20px;flex:none;position:relative">
                     
-                    
-                    
-                    
-                    
-                    
-
-                    
-                      <button aria-label="Empty, lane 4, span 6" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
                     
                     
                     
@@ -2526,33 +2027,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:52px;height:20px;flex:none;position:relative">
                     
-                    
-                    
-                    
-                    
-                    
-
-                    
-                      <button aria-label="Empty, lane 4, span 7" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-
-                    
-                    
-                    
-                    
-                  </div>
-                
-                  <div style="width:28px;height:56px;flex:none;position:relative">
-                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:27px;height:2px;background:#8f9092"></div>
                     
                     
                     
@@ -2574,7 +2050,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                   </div>
                 
-                  <div style="width:56px;height:56px;flex:none;position:relative">
+                  <div style="width:28px;height:20px;flex:none;position:relative">
                     
                     
                     
@@ -2583,7 +2059,531 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
 
                     
-                      <button aria-label="Empty, lane 4, span 8" style="display:block;width:56px;height:56px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:12px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:20px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:20px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:20px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:20px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:20px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:20px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:20px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+              </div>
+            
+              <div style="height:52px;flex:none;display:flex;align-items:stretch">
+                
+                  <div style="width:52px;height:52px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                      <button aria-label="Empty, lane 4, span 1" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:52px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                      <button aria-label="Oct Pitch, lane 4, span 2" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px solid #ffd331;border-radius:11px;background:#000;color:#fff;font-size:10px;font-weight:500;padding:2px">Oct Pitch</button>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:52px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                      <button aria-label="Empty, lane 4, span 3" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:52px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                      <button aria-label="Empty, lane 4, span 4" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:52px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                      <button aria-label="Empty, lane 4, span 5" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:52px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                      <button aria-label="Empty, lane 4, span 6" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:52px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                      <button aria-label="Empty, lane 4, span 7" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:28px;height:52px;flex:none;position:relative">
+                    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:25px;height:2px;background:#8f9092"></div>
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                    
+                  </div>
+                
+                  <div style="width:52px;height:52px;flex:none;position:relative">
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                      <button aria-label="Empty, lane 4, span 8" style="display:block;width:52px;height:52px;box-sizing:border-box;border:2px dashed #4a4d4a;border-radius:11px;background:#101010;color:#949694;font-size:20px;padding:0">+</button>
                     
                     
                     
@@ -2606,17 +2606,17 @@ button{font:inherit;color:inherit;cursor:pointer}
 
         <div style="flex:none;width:44px;display:flex;flex-direction:column">
           
-            <div style="height:56px;flex:none;display:flex;align-items:stretch">
+            <div style="height:52px;flex:none;display:flex;align-items:stretch">
               
                 <button aria-label="Output route, lane 1" style="width:44px;border:0;border-radius:8px;background:#101010;color:#e6e6e6;font-size:10px;font-weight:700;line-height:1.2;padding:0">OUT<br>1</button>
               
             </div>
           
-            <div style="height:24px;flex:none;display:flex;align-items:stretch">
+            <div style="height:20px;flex:none;display:flex;align-items:stretch">
               
             </div>
           
-            <div style="height:56px;flex:none;display:flex;align-items:stretch">
+            <div style="height:52px;flex:none;display:flex;align-items:stretch">
               
                 <button aria-label="Output route, lane 2" style="width:44px;border:0;border-radius:8px;background:#101010;color:#e6e6e6;font-size:10px;font-weight:700;line-height:1.2;padding:0">OUT<br>2</button>
               
@@ -2626,17 +2626,17 @@ button{font:inherit;color:inherit;cursor:pointer}
               
             </div>
           
-            <div style="height:56px;flex:none;display:flex;align-items:stretch">
+            <div style="height:52px;flex:none;display:flex;align-items:stretch">
               
                 <button aria-label="Output route, lane 3" style="width:44px;border:0;border-radius:8px;background:#101010;color:#e6e6e6;font-size:10px;font-weight:700;line-height:1.2;padding:0">OUT<br>3</button>
               
             </div>
           
-            <div style="height:24px;flex:none;display:flex;align-items:stretch">
+            <div style="height:20px;flex:none;display:flex;align-items:stretch">
               
             </div>
           
-            <div style="height:56px;flex:none;display:flex;align-items:stretch">
+            <div style="height:52px;flex:none;display:flex;align-items:stretch">
               
                 <button aria-label="Output route, lane 4" style="width:44px;border:0;border-radius:8px;background:#101010;color:#e6e6e6;font-size:10px;font-weight:700;line-height:1.2;padding:0">OUT<br>4</button>
               
@@ -2681,7 +2681,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   <!-- Mode popover under the 3-column type switch in the Gig panel -->
   
   
-    <div aria-hidden="true" style="position:absolute;left:190px;top:180px;width:40px;height:40px;border-radius:50%;background:#0875e7;color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;z-index:6;box-shadow:0 6px 12px rgba(0,0,0,.3)">S</div>
+    <div aria-hidden="true" style="position:absolute;left:182px;top:171px;width:40px;height:40px;border-radius:50%;background:#0875e7;color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;z-index:6;box-shadow:0 6px 12px rgba(0,0,0,.3)">S</div>
   
   
   
