@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8"><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap');
+body{margin:0;background:#000;font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:#fff}
+td,th{text-align:left;padding:5px 8px;border-bottom:1px solid #292c29;font-size:12px;vertical-align:top;line-height:1.35}
+th{font-size:11px;letter-spacing:.05em;color:#949694}
+</style></head><body style="margin:0;background:#000"><div id="r">
+
+<div style="width:640px;height:880px;box-sizing:border-box;background:#000;padding:28px;display:flex;flex-direction:column;gap:14px;overflow:hidden">
+  <h1 style="margin:0;font-size:22px">Navigation map</h1>
+  <table style="border-collapse:collapse;width:100%">
+    <thead><tr><th>Control</th><th>Lives in</th><th>Opens as</th></tr></thead>
+    <tbody>
+      <tr><td>Device pill</td><td>Header</td><td>Panel takeover: Devices</td></tr><tr><td>TAP 120</td><td>Header</td><td>Tap tempo (hold: Tempo screen)</td></tr><tr><td>Tuner icon</td><td>Header</td><td>Full-screen Tuner</td></tr><tr><td>Type switch (one rotating button)</td><td>Header</td><td>Cycles PRESET, SCENE, STOMP; the 8 tiles change. Placement provisional</td></tr>
+      <tr><td>Menu (3 dots)</td><td>Header</td><td>Full-screen Menu: APP (Remote MCP, Gig View, Devices), FILE, QUAD CORTEX</td></tr>
+      <tr><td>I/O</td><td>Header</td><td>Full-screen I/O (overview, panes) and Global EQ</td></tr>
+      
+      <tr><td>Scene badge</td><td>Preset bar</td><td>Popover under the badge</td></tr>
+      <tr><td>Preset name</td><td>Preset bar</td><td>Full-screen Directory</td></tr>
+      <tr><td>Prev / next arrows</td><td>Preset bar, around the title</td><td>Previous and next preset (placement provisional)</td></tr>
+      <tr><td>SAVE, UNDO, REDO</td><td>Preset bar</td><td>Immediate</td></tr>
+      
+      <tr><td>Empty span +</td><td>Grid</td><td>Full-screen Add Device browser (categories, then devices)</td></tr>
+      <tr><td>Filled span</td><td>Grid</td><td>Editor replaces the Gig view</td></tr>
+      <tr><td>Split / Mix token</td><td>Gutter</td><td>Splitter or Mixer editor replaces the Gig view</td></tr>
+      <tr><td>IN / OUT</td><td>Grid clamps</td><td>Panel takeover: Input Gate / lane output, route picker</td></tr>
+      
+      
+      <tr><td>Footswitch tiles (square)</td><td>Panel zone</td><td>Same action as the hardware switch in the current mode</td></tr>
+      <tr><td>Master Volume</td><td>Menu</td><td>Panel takeover; knob on QC, +/- on mini (reached from Settings and Outputs)</td></tr>
+    </tbody>
+  </table>
+  <div>
+    <div style="font-size:11px;letter-spacing:.05em;color:#949694;margin-bottom:6px">QUAD CORTEX VS MINI</div>
+    <ul style="margin:0;padding-left:18px;font-size:12px;line-height:1.5;color:#dedfde">
+      <li>Footswitches: 8 (A to H) on the Quad Cortex, 4 rotary (A to D) on the mini, but the app always shows 8 squares; Page I/II is only a visual on the mini's scene button.</li>
+      <li>Parameter encoders: A to H on the Quad Cortex, only C and D (focus) on the mini. The editor tags tiles accordingly.</li>
+      <li>Master volume: a knob on the Quad Cortex, plus and minus buttons on the mini.</li>
+      <li>The 3-icon type switch (preset, scene, stomp) sits above the 8 squares and rotates them on tap; no pages.</li>
+      <li>Same CorOS Grid, 4 lanes by 8 spans. The mini's display resolution is not published, so nothing here assumes 800 x 480.</li>
+    </ul>
+  </div>
+  <div style="font-size:11px;color:#949694;line-height:1.4">Sources: Neural DSP Quad Cortex and Quad Cortex mini manuals 4.1.1, as summarized in the forge's qc-device-knowledge skill and research notes. Knobs follow the forge's rotary dial: 270 degree sweep, pointer, accent arc.</div>
+</div>
+</div></body></html>

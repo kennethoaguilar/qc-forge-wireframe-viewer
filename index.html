@@ -1,0 +1,106 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>QC Forge Wireframe — presenter</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#000;color:#eee;font:14px/1.4 system-ui,sans-serif;overscroll-behavior:none}
+button{font:inherit;color:inherit;cursor:pointer}
+#start{height:100%;overflow:auto;padding:28px 20px 60px;max-width:1100px;margin:auto}
+#start h1{font-size:24px;margin:0 0 4px}
+#start p{color:#999;margin:0 0 24px}
+.playall{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border:0;border-radius:10px;background:#42fb63;color:#000;font-weight:800;font-size:15px;margin-bottom:26px}
+.groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.group{border:1px solid #2a2a2a;background:#111;border-radius:12px;padding:14px}
+.group h2{font-size:14px;margin:0 0 10px;display:flex;justify-content:space-between;align-items:center}
+.group h2 button{border:0;background:#42fb63;color:#000;border-radius:6px;padding:4px 9px;font-size:11px;font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid #333;background:#1a1a1a;border-radius:6px;padding:5px 8px;font-size:11px;color:#ccc;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chip:hover{border-color:#42fb63;color:#fff}
+#player{height:100%;display:none;flex-direction:column}
+#player.on{display:flex}
+#bar{flex:none;height:52px;display:flex;align-items:center;gap:8px;padding:0 10px;border-bottom:1px solid #222;background:#0b0b0b}
+#bar #title{flex:1;min-width:0;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#bar #count{font-size:11px;color:#888;white-space:nowrap}
+#bar button{border:1px solid #333;background:#181818;border-radius:7px;min-width:38px;height:36px;padding:0 9px;font-size:13px}
+#bar button:first-child{font-size:11px}
+#stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#000;touch-action:pan-y}
+#wrap{position:relative;flex:none}
+#frame{position:absolute;left:0;top:0;border:0;background:#000;transform-origin:0 0}
+#hint{flex:none;text-align:center;font-size:11px;color:#666;padding:6px}
+</style>
+<div id="start">
+  <h1>QC Forge mobile wireframe</h1>
+  <p>Select a panel to start, or play through every view. Swipe or use ← / → to move between boards.</p>
+  <button class="playall" id="playall">▶ Play all boards</button>
+  <div class="groups" id="groups"></div>
+</div>
+<div id="player">
+  <div id="bar">
+    <button id="back">◀ Panels</button>
+    <div id="title"></div>
+    <div id="count"></div>
+    <button id="prev" aria-label="Previous board">‹</button>
+    <button id="next" aria-label="Next board">›</button>
+  </div>
+  <div id="stage"><div id="wrap"><iframe id="frame" title="board"></iframe></div></div>
+  <div id="hint">swipe left/right · ← → keys · Esc returns to panels</div>
+</div>
+<script>
+const BOARDS = [{"name": "Mai", "title": "Phone portrait: grid + Gig view (PRESET type)", "w": 390, "h": 844}, {"name": "Edi", "title": "Phone portrait: editing an effect", "w": 390, "h": 844}, {"name": "E", "title": "Phone portrait: editing EQ", "w": 390, "h": 844}, {"name": "Min", "title": "Mini: Gig view", "w": 390, "h": 844}, {"name": "MiniEdi", "title": "Mini: editing an effect", "w": 390, "h": 844}, {"name": "Splitte", "title": "Splitter", "w": 390, "h": 844}, {"name": "Mixe", "title": "Mixer", "w": 390, "h": 844}, {"name": "CabEdi", "title": "CabEdit", "w": 390, "h": 844}, {"name": "Bloc", "title": "Phone: dragging a block", "w": 390, "h": 844}, {"name": "Spli", "title": "Phone: dragging a split token", "w": 390, "h": 844}, {"name": "Legen", "title": "Gestures and drop rules", "w": 520, "h": 700}, {"name": "Spe", "title": "Layout and sizing spec", "w": 520, "h": 1000}, {"name": "Na", "title": "Navigation map", "w": 640, "h": 880}, {"name": "Lan", "title": "Phone landscape: same header, grid and Gig view equal", "w": 844, "h": 390}, {"name": "LandEdi", "title": "Phone landscape: editing", "w": 844, "h": 390}, {"name": "Pa", "title": "iPad landscape: grid left, Gig view right", "w": 1180, "h": 820}, {"name": "PadEdi", "title": "iPad landscape: editing", "w": 1180, "h": 820}, {"name": "PadSplitte", "title": "iPad landscape: splitter editor", "w": 1180, "h": 820}, {"name": "PadMin", "title": "iPad landscape: mini", "w": 1180, "h": 820}, {"name": "S-men", "title": "Screen: Grid menu", "w": 390, "h": 844}, {"name": "S-di", "title": "Screen: Preset Directory", "w": 390, "h": 844}, {"name": "S-dirse", "title": "Screen: Directory: multi-select", "w": 390, "h": 844}, {"name": "S-dirmen", "title": "Screen: Directory: preset menu", "w": 390, "h": 844}, {"name": "S-ad", "title": "Screen: Add Device: categories", "w": 390, "h": 844}, {"name": "S-add", "title": "Screen: Add Device: model list", "w": 390, "h": 844}, {"name": "S-add", "title": "Screen: Add Device: Neural Capture", "w": 390, "h": 844}, {"name": "S-devmen", "title": "Screen: Device context menu", "w": 390, "h": 844}, {"name": "S-savecu", "title": "Screen: Save Current Parameters", "w": 390, "h": 844}, {"name": "S-fsassig", "title": "Screen: Footswitch assignment prompt", "w": 390, "h": 844}, {"name": "S-exp", "title": "Screen: Expression assignment", "w": 390, "h": 844}, {"name": "S-rout", "title": "Screen: Input route picker", "w": 390, "h": 844}, {"name": "S-routeou", "title": "Screen: Output route picker", "w": 390, "h": 844}, {"name": "S-splitplac", "title": "Screen: Split / mixer placement", "w": 390, "h": 844}, {"name": "S-lan", "title": "Screen: Input Gate / lane output", "w": 390, "h": 844}, {"name": "S-cp", "title": "Screen: CPU Monitor", "w": 390, "h": 844}, {"name": "S-scen", "title": "Screen: Scene selector", "w": 390, "h": 844}, {"name": "S-mod", "title": "Screen: Mode selector", "w": 390, "h": 844}, {"name": "S-scenelabe", "title": "Screen: Scene label and colour", "w": 390, "h": 844}, {"name": "S-copyscen", "title": "Screen: Copy Scene", "w": 390, "h": 844}, {"name": "S-swapscen", "title": "Screen: Swap Scene", "w": 390, "h": 844}, {"name": "S-sav", "title": "Screen: Save Preset", "w": 390, "h": 844}, {"name": "S-midiou", "title": "Screen: Preset MIDI Out", "w": 390, "h": 844}, {"name": "S-de", "title": "Screen: Devices sheet", "w": 390, "h": 844}, {"name": "S-remot", "title": "Screen: Remote MCP", "w": 390, "h": 844}, {"name": "S-inf", "title": "Screen: Device Information", "w": 390, "h": 844}, {"name": "S-gi", "title": "Screen: Gig View (full screen)", "w": 390, "h": 844}, {"name": "S-gig", "title": "Screen: Gig View: scene tools", "w": 390, "h": 844}, {"name": "S-i", "title": "Screen: I/O overview", "w": 390, "h": 844}, {"name": "S-ioi", "title": "Screen: I/O: input", "w": 390, "h": 844}, {"name": "S-ioou", "title": "Screen: I/O: outputs", "w": 390, "h": 844}, {"name": "S-ge", "title": "Screen: Global EQ (placeholder curve)", "w": 390, "h": 844}, {"name": "S-tune", "title": "Screen: Tuner", "w": 390, "h": 844}, {"name": "S-temp", "title": "Screen: Tempo & Metronome", "w": 390, "h": 844}, {"name": "S-se", "title": "Screen: Settings", "w": 390, "h": 844}, {"name": "S-mode", "title": "Screen: Modes Configuration", "w": 390, "h": 844}, {"name": "S-abou", "title": "Screen: About", "w": 390, "h": 844}, {"name": "S-about", "title": "Screen: About: Display", "w": 390, "h": 844}, {"name": "S-loope", "title": "Screen: Looper X", "w": 390, "h": 844}, {"name": "S-mirro", "title": "Screen: Unit mirror", "w": 390, "h": 844}, {"name": "S-vo", "title": "Screen: Master Volume (QC)", "w": 390, "h": 844}, {"name": "S-vol", "title": "Screen: Master Volume (mini)", "w": 390, "h": 844}, {"name": "S-confir", "title": "Screen: Confirm dialog", "w": 390, "h": 844}, {"name": "S-promp", "title": "Screen: Text prompt", "w": 390, "h": 844}, {"name": "S-notic", "title": "Screen: Notice bar", "w": 390, "h": 844}, {"name": "S-ntoas", "title": "Screen: Blocked notice", "w": 390, "h": 844}, {"name": "PS-men", "title": "iPad screen: Grid menu", "w": 1180, "h": 820}, {"name": "PS-di", "title": "iPad screen: Preset Directory", "w": 1180, "h": 820}, {"name": "PS-ad", "title": "iPad screen: Add Device", "w": 1180, "h": 820}, {"name": "PS-i", "title": "iPad screen: I/O", "w": 1180, "h": 820}, {"name": "PS-se", "title": "iPad screen: Settings", "w": 1180, "h": 820}, {"name": "PS-gi", "title": "iPad screen: Gig View", "w": 1180, "h": 820}, {"name": "PS-devmen", "title": "iPad screen: Device context menu", "w": 1180, "h": 820}, {"name": "PS-sav", "title": "iPad screen: Save Preset", "w": 1180, "h": 820}, {"name": "LS-men", "title": "Phone landscape screen: Grid menu", "w": 844, "h": 390}, {"name": "LS-ad", "title": "Phone landscape screen: Add Device", "w": 844, "h": 390}, {"name": "LS-sav", "title": "Phone landscape screen: Save Preset", "w": 844, "h": 390}, {"name": "GigScen", "title": "Phone: Gig view, SCENE type", "w": 390, "h": 844}, {"name": "GigStom", "title": "Phone: Gig view, STOMP type", "w": 390, "h": 844}, {"name": "Pad", "title": "iPad portrait: grid top, Gig view below", "w": 820, "h": 1180}, {"name": "PadPEdi", "title": "iPad portrait: editing", "w": 820, "h": 1180}];
+const GROUP_ORDER = ['Core phone','Phone states','Phone landscape','iPad landscape','iPad portrait','Phone screens','Phone landscape screens','iPad landscape screens'];
+function groupOf(name){
+  if (name.startsWith('S-')) return 'Phone screens';
+  if (name.startsWith('PS-')) return 'iPad landscape screens';
+  if (name.startsWith('LS-')) return 'Phone landscape screens';
+  if (name.startsWith('PadP')) return 'iPad portrait';
+  if (name.startsWith('Pad')) return 'iPad landscape';
+  if (name.startsWith('Land')) return 'Phone landscape';
+  if (['Block','Split','Legend','Spec','Nav','GigScene','GigStomp'].includes(name)) return 'Phone states';
+  return 'Core phone';
+}
+const groups = {};
+BOARDS.forEach((b,i)=>{ b.i=i; b.group=groupOf(b.name); (groups[b.group] ||= []).push(b); });
+const start=document.getElementById('start'), player=document.getElementById('player');
+const frame=document.getElementById('frame'), wrap=document.getElementById('wrap'), stage=document.getElementById('stage');
+const title=document.getElementById('title'), count=document.getElementById('count');
+let current=0;
+function renderGroups(){
+  const root=document.getElementById('groups'); root.innerHTML='';
+  for (const g of GROUP_ORDER) {
+    const list=groups[g]; if(!list) continue;
+    const el=document.createElement('div'); el.className='group';
+    const h=document.createElement('h2'); h.innerHTML=`<span>${g} <small style="color:#777">${list.length}</small></span>`;
+    const b=document.createElement('button'); b.textContent='Start'; b.onclick=()=>play(list[0].i); h.appendChild(b); el.appendChild(h);
+    const chips=document.createElement('div'); chips.className='chips';
+    for (const item of list) { const c=document.createElement('button'); c.className='chip'; c.textContent=item.title; c.title=item.title; c.onclick=()=>play(item.i); chips.appendChild(c); }
+    el.appendChild(chips); root.appendChild(el);
+  }
+}
+function fit(){
+  const b=BOARDS[current]; if(!b) return;
+  const pad=24, availW=stage.clientWidth-pad, availH=stage.clientHeight-pad;
+  const scale=Math.max(0.05,Math.min(availW/b.w,availH/b.h));
+  wrap.style.width=(b.w*scale)+'px'; wrap.style.height=(b.h*scale)+'px';
+  frame.style.width=b.w+'px'; frame.style.height=b.h+'px'; frame.style.transform='scale('+scale+')';
+}
+function play(i){
+  current=(i+BOARDS.length)%BOARDS.length;
+  const b=BOARDS[current];
+  frame.src='boards/'+b.name+'.html';
+  title.textContent=b.title; count.textContent=(current+1)+' / '+BOARDS.length;
+  start.style.display='none'; player.classList.add('on');
+  requestAnimationFrame(fit);
+}
+function back(){ player.classList.remove('on'); start.style.display=''; frame.src='about:blank'; }
+function step(d){ play(current+d); }
+document.getElementById('playall').onclick=()=>play(0);
+document.getElementById('back').onclick=back;
+document.getElementById('prev').onclick=()=>step(-1);
+document.getElementById('next').onclick=()=>step(1);
+window.addEventListener('resize',fit);
+window.addEventListener('keydown',e=>{ if(e.key==='ArrowLeft')step(-1); else if(e.key==='ArrowRight'||e.key===' ')step(1); else if(e.key==='Escape')back(); });
+let sx=0,sy=0;
+stage.addEventListener('touchstart',e=>{sx=e.changedTouches[0].clientX;sy=e.changedTouches[0].clientY;},{passive:true});
+stage.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy; if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy))step(dx<0?1:-1);},{passive:true});
+renderGroups();
+</script>
