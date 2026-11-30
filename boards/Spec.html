@@ -11,17 +11,18 @@ th{font-size:11px;letter-spacing:.05em;color:#949694}
   <table style="border-collapse:collapse;width:100%">
     <thead><tr><th>Element</th><th>Phone portrait</th><th>Phone landscape</th><th>iPad landscape</th><th>iPad portrait</th></tr></thead>
     <tbody>
-      <tr><td>Grid / Gig view split</td><td>390 px wide, stacked</td><td>422 px wide each</td><td>590 px wide each</td><td>530 px tall each</td></tr>
-      <tr><td>Block cell</td><td>72 px (13 mm)</td><td>56 px (10 mm)</td><td>98 px (17 mm)</td><td>98 px</td></tr>
-      <tr><td>Gutter</td><td>24 / 10 / 24</td><td>24 / 8 / 24</td><td>44 / 24 / 44</td><td>44 / 24 / 44 px</td></tr>
-      <tr><td>Spans visible</td><td>about 3</td><td>about 3.5</td><td>4 whole</td><td>4 whole, then scroll</td></tr>
+      <tr><td>Grid / Gig view split</td><td>390 px wide, stacked</td><td>422 px wide each</td><td>590 px wide each</td><td>510 px tall each</td></tr>
+      <tr><td>Block cell</td><td>72 px (13 mm)</td><td>52 px</td><td>98 px (17 mm)</td><td>98 px</td></tr>
+      <tr><td>Lane gaps (1-2 / 2-3 / 3-4)</td><td>24 / 10 / 24</td><td>20 / 8 / 20</td><td>44 / 24 / 44</td><td>44 / 24 / 44</td></tr>
+      <tr><td>Gutter</td><td>28 px</td><td>28 px</td><td>28 px</td><td>28 px</td></tr>
+      <tr><td>Spans visible</td><td>about 3</td><td>about 3.5</td><td>4 whole</td><td>about 5</td></tr>
       <tr><td>IN / OUT clamp</td><td>44 px</td><td>44 px</td><td>44 px</td><td>44 px</td></tr>
       <tr><td>Header controls</td><td>device pill left; SAVE, UNDO, REDO, Menu right-clustered (44 each); no type switch/TAP/tuner/I/O</td><td>same</td><td>same</td><td>same</td></tr>
-      <tr><td>Tuner light bar</td><td>full-width seamless gradient under preset bar; centred note letter</td><td>28 px row</td><td>same</td><td>same</td></tr>
+      <tr><td>Tuner light bar</td><td>full-width seamless gradient under preset bar; centred note letter</td><td>22 px row</td><td>40 px row</td><td>40 px row</td></tr>
       <tr><td>Gig panel controls</td><td>3-column PRESET/SCENE/STOMP switch, then 2x4 squares, then TAP bar</td><td>same</td><td>same</td><td>same</td></tr>
-      <tr><td>Footswitch tiles (8, 4 x 2, SQUARE)</td><td>89 px</td><td>93 px</td><td>137 px</td><td>195 px</td></tr>
-      <tr><td>Editor tile (8, 4 x 2, fills the zone)</td><td>92 px min, 52 dial</td><td>84 px min, 44 dial</td><td>190 px min, 100 dial</td><td>190 px min, 100 dial</td></tr>
-      <tr><td>Toggle</td><td>22 x 46 pill</td><td>22 x 46 pill</td><td>22 x 46 pill</td><td>22 x 46 pill (canon)</td></tr>
+      <tr><td>Footswitch tiles (8, 4 x 2, SQUARE)</td><td>89 px</td><td>74 px</td><td>137 px</td><td>191 px</td></tr>
+      <tr><td>Editor tile (8, 4 x 2, fills the zone)</td><td>92 px min, 52 dial</td><td>72 px min, 40 dial</td><td>190 px min, 100 dial</td><td>190 px min, 100 dial</td></tr>
+      <tr><td>Toggle (2-way / 3-way)</td><td>22x46 / 22x57</td><td>17x36 / 17x37</td><td>34x72 / 34x58</td><td>34x72 / 34x58</td></tr>
       <tr><td>Split / mix token</td><td>24 px visible</td><td>24 px visible</td><td>24 px visible</td><td>24 px visible</td></tr>
     </tbody>
   </table>
@@ -30,7 +31,7 @@ th{font-size:11px;letter-spacing:.05em;color:#949694}
     <ul style="margin:0;padding-left:18px;font-size:13px;line-height:1.55;color:#dedfde">
       <li>Microsoft thumb study: 9.2 to 9.6 mm recommended; no error difference above that.</li>
       <li>Other studies favor 15.9 mm and up. Landscape phone cells (10 mm) clear the floor but sit below that, because height is the tight dimension.</li>
-      <li>Every tappable control is 44 px or more in at least its short side; tokens keep a 44 px hit area.</li>
+      <li>44 px short-side default with documented compact exceptions (tuner rows, editor tabs, pills, chips, keys, arrows); tokens keep a 44 px hit area.</li>
       <li>Lines run only through gutters, never behind a cell.</li>
     </ul>
   </div>

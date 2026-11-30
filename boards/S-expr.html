@@ -48,7 +48,7 @@ button{font:inherit;color:inherit;cursor:pointer}
         
         
       
-        <div style="flex:none;font-size:11px;font-weight:700;letter-spacing:.06em;color:#949694;padding:12px 12px 6px">ASSIGNED</div>
+        <div style="flex:none;font-size:11px;font-weight:700;letter-spacing:.06em;color:#949694;padding:12px 12px 6px">ASSIGN / ASSIGNED</div>
         
         
         
@@ -69,18 +69,28 @@ button{font:inherit;color:inherit;cursor:pointer}
         
         
         
+        
+        
+          <div style="flex:none;display:flex;flex-wrap:wrap;gap:6px;padding:4px 12px">
+            <button aria-label="Gain" style="height:36px;border:0;border-radius:18px;background:#42fb63;color:#000;opacity:1;font-size:12px;font-weight:700;padding:0 14px;white-space:nowrap">Gain</button><button aria-label="Bypass" style="height:36px;border:0;border-radius:18px;background:#292c29;color:#fff;opacity:1;font-size:12px;font-weight:700;padding:0 14px;white-space:nowrap">Bypass</button><button aria-label="Wah" style="height:36px;border:0;border-radius:18px;background:#292c29;color:#fff;opacity:1;font-size:12px;font-weight:700;padding:0 14px;white-space:nowrap">Wah</button><button aria-label="Level" style="height:36px;border:0;border-radius:18px;background:#292c29;color:#fff;opacity:1;font-size:12px;font-weight:700;padding:0 14px;white-space:nowrap">Level</button><button aria-label="+ Parameter" style="height:36px;border:0;border-radius:18px;background:#292c29;color:#fff;opacity:1;font-size:12px;font-weight:700;padding:0 14px;white-space:nowrap">+ Parameter</button>
+          </div>
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+      
+        
+        
+        
+        
           <div style="flex:none;background:#181c18;border-radius:10px;margin:4px 12px;overflow:hidden">
-            
-              <button aria-label="Gain" style="width:100%;min-height:52px;box-sizing:border-box;border:0;border-bottom:1px solid #292c29;background:transparent;color:#fff;opacity:1;display:flex;align-items:center;gap:12px;padding:6px 12px;text-align:left">
-                
-                
-                
-                <span style="flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25"><span style="font-size:15px;font-weight:400">Gain</span></span>
-                <span style="font-size:13px;color:#949694;white-space:nowrap">0.0 - 8.0</span>
-                
-                
-                <span aria-hidden="true" style="color:#949694;font-size:18px">›</span>
-              </button>
             
               <button aria-label="Bypass" style="width:100%;min-height:52px;box-sizing:border-box;border:0;border-bottom:1px solid #292c29;background:transparent;color:#fff;opacity:1;display:flex;align-items:center;gap:12px;padding:6px 12px;text-align:left">
                 
@@ -93,12 +103,12 @@ button{font:inherit;color:inherit;cursor:pointer}
                 <span aria-hidden="true" style="color:#949694;font-size:18px">›</span>
               </button>
             
-              <button aria-label="+ Assign parameter" style="width:100%;min-height:52px;box-sizing:border-box;border:0;border-bottom:1px solid #292c29;background:transparent;color:#fff;opacity:1;display:flex;align-items:center;gap:12px;padding:6px 12px;text-align:left">
+              <button aria-label="Switch delay" style="width:100%;min-height:52px;box-sizing:border-box;border:0;border-bottom:1px solid #292c29;background:transparent;color:#fff;opacity:1;display:flex;align-items:center;gap:12px;padding:6px 12px;text-align:left">
                 
                 
                 
-                <span style="flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25"><span style="font-size:15px;font-weight:400">+ Assign parameter</span></span>
-                
+                <span style="flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25"><span style="font-size:15px;font-weight:400">Switch delay</span></span>
+                <span style="font-size:13px;color:#949694;white-space:nowrap">200 ms</span>
                 
                 
                 <span aria-hidden="true" style="color:#949694;font-size:18px">›</span>
@@ -106,6 +116,44 @@ button{font:inherit;color:inherit;cursor:pointer}
             
           </div>
         
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+      
+        <div style="flex:none;font-size:11px;font-weight:700;letter-spacing:.06em;color:#949694;padding:12px 12px 6px">SWITCH ON</div>
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+      
+        
+        
+        
+        
+        
+          <div role="tablist" style="flex:none;display:flex;gap:2px;margin:6px 12px;height:44px;border-radius:8px;overflow:hidden">
+            <button role="tab" aria-label="STOP" style="flex:1;min-width:0;border:0;background:#42fb63;color:#000;font-size:11px;font-weight:700;letter-spacing:.03em;padding:0 4px;opacity:1">STOP</button><button role="tab" aria-label="SWITCH" style="flex:1;min-width:0;border:0;background:#292c29;color:#fff;font-size:11px;font-weight:700;letter-spacing:.03em;padding:0 4px;opacity:1">SWITCH</button><button role="tab" aria-label="HEEL-TOE" style="flex:1;min-width:0;border:0;background:#292c29;color:#fff;font-size:11px;font-weight:700;letter-spacing:.03em;padding:0 4px;opacity:1">HEEL-TOE</button>
+          </div>
         
         
         
@@ -144,53 +192,21 @@ button{font:inherit;color:inherit;cursor:pointer}
                 <span style="font-size:12px;line-height:14px;font-weight:700">8.0</span>
               </button>
             
-              <button aria-label="INVERT, Off" style="height:108px;min-width:0;box-sizing:border-box;border:0;border-radius:8px;background:#181c18;padding:6px 2px 5px;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
-                <span style="font-size:10px;line-height:12px;color:#949694;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%">INVERT</span>
+              <button aria-label="INVERT RANGE, Off" style="height:108px;min-width:0;box-sizing:border-box;border:0;border-radius:8px;background:#181c18;padding:6px 2px 5px;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
+                <span style="font-size:10px;line-height:12px;color:#949694;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%">INVERT RANGE</span>
                 
                 <svg viewBox="0 0 22 46" width="22" height="46" aria-hidden="true" style="display:block"><rect width="22" height="46" rx="9.4" fill="#101010"></rect><circle cx="11" cy="35" r="7.49" fill="none" stroke="#42fb63" stroke-width="2.83"></circle></svg>
                 <span style="font-size:12px;line-height:14px;font-weight:700">Off</span>
               </button>
             
-              <button aria-label="LATCH, On" style="height:108px;min-width:0;box-sizing:border-box;border:0;border-radius:8px;background:#181c18;padding:6px 2px 5px;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
-                <span style="font-size:10px;line-height:12px;color:#949694;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%">LATCH</span>
+              <button aria-label="LATCH EMULATION, On" style="height:108px;min-width:0;box-sizing:border-box;border:0;border-radius:8px;background:#181c18;padding:6px 2px 5px;display:flex;flex-direction:column;align-items:center;justify-content:space-between">
+                <span style="font-size:10px;line-height:12px;color:#949694;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%">LATCH EMULATION</span>
                 
                 <svg viewBox="0 0 22 46" width="22" height="46" aria-hidden="true" style="display:block"><rect width="22" height="46" rx="9.4" fill="#101010"></rect><circle cx="11" cy="11" r="7.49" fill="none" stroke="#42fb63" stroke-width="2.83"></circle></svg>
                 <span style="font-size:12px;line-height:14px;font-weight:700">On</span>
               </button>
             
           </div>
-        
-        
-        
-        
-        
-        
-        
-        
-      
-        
-        
-        
-        
-          <div style="flex:none;background:#181c18;border-radius:10px;margin:4px 12px;overflow:hidden">
-            
-              <button aria-label="Switch delay" style="width:100%;min-height:52px;box-sizing:border-box;border:0;border-bottom:1px solid #292c29;background:transparent;color:#fff;opacity:1;display:flex;align-items:center;gap:12px;padding:6px 12px;text-align:left">
-                
-                
-                
-                <span style="flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25"><span style="font-size:15px;font-weight:400">Switch delay</span></span>
-                <span style="font-size:13px;color:#949694;white-space:nowrap">200 ms</span>
-                
-                
-                <span aria-hidden="true" style="color:#949694;font-size:18px">›</span>
-              </button>
-            
-          </div>
-        
-        
-        
-        
-        
         
         
         
