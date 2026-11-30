@@ -11,10 +11,8 @@ button{font:inherit;color:inherit;cursor:pointer}
   <!-- App chrome -->
   <div style="height:52px;flex:none;box-sizing:border-box;padding:0 8px;display:flex;align-items:center;gap:6px;border-bottom:1px solid #292c29">
     
-    <button aria-label="Devices, LOCAL" style="height:32px;padding:0 12px;border:0;background:#181c18;color:#fff;border-radius:16px;display:flex;align-items:center;gap:6px;font-size:11px;font-weight:700;white-space:nowrap"><span aria-hidden="true" style="width:8px;height:8px;border-radius:50%;background:#42fb63"></span>LOCAL</button>
+    <button aria-label="Devices, QC" style="height:44px;padding:0 12px;border:0;background:#181c18;color:#fff;border-radius:22px;display:flex;align-items:center;gap:6px;font-size:11px;font-weight:700;white-space:nowrap"><span aria-hidden="true" style="width:8px;height:8px;border-radius:50%;background:#42fb63"></span>QC</button>
     <div style="flex:1"></div>
-    <button aria-label="Tap tempo, 120 BPM. Hold for Tempo" style="width:56px;height:44px;flex:none;border:0;border-radius:8px;background:#292c29;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1"><span style="font-size:9px;font-weight:700;letter-spacing:.08em;color:#949694">TAP</span><span style="font-size:15px;font-weight:700">120</span></button>
-    <button aria-label="Tuner" style="width:44px;height:44px;flex:none;border:0;border-radius:8px;background:#292c29;padding:0;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 18a8 8 0 0 1 16 0" fill="none" stroke="#fff" stroke-width="2"></path><path d="M12 18l4-7" stroke="#42fb63" stroke-width="2.4" stroke-linecap="round"></path><circle cx="12" cy="18" r="1.8" fill="#fff"></circle></svg></button>
     <button aria-label="Footswitch type: Preset. Tap to switch" style="width:44px;height:44px;flex:none;border:0;border-radius:8px;background:#292c29;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px">
       <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="#42fb63" stroke-width="2" fill="none"></path></svg>
       
@@ -39,8 +37,9 @@ button{font:inherit;color:inherit;cursor:pointer}
   <!-- Body: grid zone and panel zone are always the same size -->
   <div style="flex:1;min-height:0;display:flex;flex-direction:column">
 
-    <!-- GRID ZONE: centred in its half -->
-    <div style="flex:1 1 0;min-width:0;min-height:0;box-sizing:border-box;padding:8px 8px 0;display:flex;flex-direction:column;justify-content:center;border-bottom:1px solid #292c29">
+    <!-- GRID ZONE: same outer box as the panel zone; padding and hairline live on the inner wrapper -->
+    <div style="flex:1 1 0;min-width:0;min-height:0;box-sizing:border-box;display:flex;flex-direction:column;box-shadow:inset 0 -1px 0 #292c29">
+      <div style="flex:1;min-height:0;box-sizing:border-box;padding:8px 8px 0;display:flex;flex-direction:column;justify-content:center">
       <div style="flex:none;display:flex;gap:4px">
         <div style="flex:none;width:44px;display:flex;flex-direction:column">
           
@@ -103,6 +102,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -118,6 +119,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -147,6 +150,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -168,6 +173,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -183,6 +190,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -212,6 +221,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -235,6 +246,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -250,6 +263,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -279,6 +294,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -300,6 +317,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -315,6 +334,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -344,6 +365,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -362,6 +385,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                       <button aria-label="Tape Delay, lane 1, span 7" style="display:block;width:72px;height:72px;box-sizing:border-box;border:2px solid #00ffde;border-radius:16px;background:#000;color:#fff;font-size:11px;font-weight:500;padding:2px">Tape Delay</button>
+                    
+                    
                     
                     
                     
@@ -388,6 +413,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -406,6 +433,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                       <button aria-label="Plate Verb, lane 1, span 8" style="display:block;width:72px;height:72px;box-sizing:border-box;border:2px solid #00ffde;border-radius:16px;background:#000;color:#fff;font-size:11px;font-weight:500;padding:2px">Plate Verb</button>
+                    
+                    
                     
                     
                     
@@ -436,6 +465,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -451,6 +482,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -478,6 +511,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -493,6 +528,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     <div aria-hidden="true" style="position:absolute;left:13px;width:2px;top:0;bottom:0;background:#8f9092"></div>
 
+                    
+                    
                     
                     
                     
@@ -524,6 +561,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -539,6 +578,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -566,6 +607,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -587,6 +630,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -602,6 +647,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -623,6 +670,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     <div aria-hidden="true" style="position:absolute;left:13px;width:2px;top:0;bottom:0;background:#8f9092"></div>
 
+                    
+                    
                     
                     
                     
@@ -654,6 +703,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -669,6 +720,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -696,6 +749,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -717,6 +772,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -732,6 +789,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -762,6 +821,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
                       <button aria-label="Empty, lane 2, span 1" style="display:block;width:72px;height:72px;box-sizing:border-box;border:2px dashed #42fb63;border-radius:16px;background:#0f2a14;color:#42fb63;font-size:20px;padding:0">+</button>
                     
                     
@@ -786,6 +847,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -801,6 +864,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -830,6 +895,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -853,6 +920,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -868,6 +937,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -897,6 +968,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -918,6 +991,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -933,6 +1008,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -962,6 +1039,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -977,6 +1056,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1006,6 +1087,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1021,6 +1104,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1050,6 +1135,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1065,6 +1152,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1098,6 +1187,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1113,6 +1204,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1140,6 +1233,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1155,6 +1250,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1182,6 +1279,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1197,6 +1296,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1224,6 +1325,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1239,6 +1342,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1266,6 +1371,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1281,6 +1388,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1308,6 +1417,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1323,6 +1434,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1350,6 +1463,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1371,6 +1486,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1386,6 +1503,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1419,6 +1538,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1440,6 +1561,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1455,6 +1578,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1484,6 +1609,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1499,6 +1626,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1528,6 +1657,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1543,6 +1674,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1572,6 +1705,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1587,6 +1722,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1616,6 +1753,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1631,6 +1770,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1660,6 +1801,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1675,6 +1818,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1704,6 +1849,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1719,6 +1866,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1752,6 +1901,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1767,6 +1918,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1794,6 +1947,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1809,6 +1964,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1836,6 +1993,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1851,6 +2010,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1878,6 +2039,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1893,6 +2056,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1920,6 +2085,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1935,6 +2102,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -1962,6 +2131,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -1977,6 +2148,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -2004,6 +2177,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -2025,6 +2200,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -2040,6 +2217,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -2070,6 +2249,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
                       <button aria-label="Empty, lane 4, span 1" style="display:block;width:72px;height:72px;box-sizing:border-box;border:2px dashed #42fb63;border-radius:16px;background:#0f2a14;color:#42fb63;font-size:20px;padding:0">+</button>
                     
                     
@@ -2088,6 +2269,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -2117,6 +2300,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -2138,6 +2323,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -2153,6 +2340,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -2182,6 +2371,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -2197,6 +2388,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -2226,6 +2419,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -2241,6 +2436,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -2270,6 +2467,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -2285,6 +2484,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -2314,6 +2515,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -2329,6 +2532,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -2358,6 +2563,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
                     
+                    
+                    
 
                     
                     
@@ -2373,6 +2580,8 @@ button{font:inherit;color:inherit;cursor:pointer}
                     
                     
 
+                    
+                    
                     
                     
                     
@@ -2439,6 +2648,7 @@ button{font:inherit;color:inherit;cursor:pointer}
           <div style="width:100%;height:4px;background:#292c29;position:relative"><div style="position:absolute;left:0%;top:0;height:4px;width:36%;background:#8f9092"></div></div>
         </div>
       
+      </div>
     </div>
 
     <!-- PANEL ZONE: Gig view by default, replaced by the editor while editing -->
@@ -2458,6 +2668,9 @@ button{font:inherit;color:inherit;cursor:pointer}
       
 
       
+
+      <!-- New gesture states: honest board cues, no app behaviour -->
+      
     </div>
   </div>
 
@@ -2467,8 +2680,14 @@ button{font:inherit;color:inherit;cursor:pointer}
     <div aria-hidden="true" style="position:absolute;left:306px;top:116px;width:28px;height:346px;background:linear-gradient(270deg,rgba(66,251,99,.22),rgba(66,251,99,0));display:flex;align-items:center;justify-content:flex-end;color:#42fb63;font-weight:700">›</div>
   
   
-    <div aria-hidden="true" style="position:absolute;left:150px;top:276px;width:80px;height:80px;box-sizing:border-box;border:3px solid #ff2421;border-radius:16px;background:#000;color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 18px rgba(0,0,0,.28);transform:rotate(-3deg);z-index:5">Amp</div>
-    <div aria-hidden="true" style="position:absolute;left:172px;top:302px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.25);z-index:6"></div>
+    <div aria-hidden="true" style="position:absolute;left:252px;top:112px;width:80px;height:80px;box-sizing:border-box;border:3px solid #ff2421;border-radius:16px;background:#000;color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 18px rgba(0,0,0,.28);transform:rotate(-3deg);z-index:5">Amp</div>
+    <div aria-hidden="true" style="position:absolute;left:270px;top:130px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.25);z-index:6"></div>
+  
+  
+
+  <!-- Mode popover under the rotating header button -->
+  
+  
   
   
 
