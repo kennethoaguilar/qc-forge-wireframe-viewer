@@ -12,14 +12,10 @@ button{font:inherit;color:inherit;cursor:pointer}
   <div style="height:52px;flex:none;box-sizing:border-box;padding:0 8px;display:flex;align-items:center;gap:6px;border-bottom:1px solid #292c29">
     
     <button aria-label="Devices, QC" style="height:44px;padding:0 12px;border:0;background:#181c18;color:#fff;border-radius:22px;display:flex;align-items:center;gap:6px;font-size:11px;font-weight:700;white-space:nowrap"><span aria-hidden="true" style="width:8px;height:8px;border-radius:50%;background:#42fb63"></span>QC</button>
+    <button aria-label="Save preset" style="width:44px;height:44px;flex:none;border:0;border-radius:8px;background:#292c29;font-size:11px;font-weight:700;padding:0">SAVE</button>
+    <button aria-label="Undo" style="width:44px;height:44px;flex:none;border:0;border-radius:8px;background:#292c29;padding:0;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 7L4 12l5 5M4 12h10a6 6 0 0 1 0 12" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 -4)"></path></svg></button>
+    <button aria-label="Redo" style="width:44px;height:44px;flex:none;border:0;border-radius:8px;background:#292c29;padding:0;display:flex;align-items:center;justify-content:center;opacity:.4"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 7l5 5-5 5M20 12H10a6 6 0 0 0 0 12" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 -4)"></path></svg></button>
     <div style="flex:1"></div>
-    <button aria-label="Footswitch type: Stomp. Tap to switch" style="width:44px;height:44px;flex:none;border:0;border-radius:8px;background:#292c29;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px">
-      
-      
-      <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="#42fb63" stroke-width="2"></circle><circle cx="10" cy="10" r="2.5" fill="#42fb63"></circle></svg>
-      <span style="font-size:8px;font-weight:700;letter-spacing:.06em;color:#949694">STOMP</span>
-    </button>
-    <button aria-label="Input and output" style="width:44px;height:44px;flex:none;border:0;border-radius:8px;background:#292c29;font-size:12px;font-weight:700;padding:0">I/O</button>
     <button aria-label="Menu" style="width:44px;height:44px;flex:none;border:0;border-radius:8px;background:#292c29;font-size:18px;font-weight:700;padding:0">⋮</button>
   </div>
 
@@ -29,9 +25,6 @@ button{font:inherit;color:inherit;cursor:pointer}
     <button aria-label="Previous preset" style="width:40px;height:44px;flex:none;border:0;border-radius:8px;background:#181c18;padding:0;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M13 3L5 10l8 7z" fill="#fff"></path></svg></button>
     <button aria-label="Preset title, open Directory" style="flex:1;min-width:0;height:44px;border:0;background:transparent;color:#fff;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 2px;text-align:center">Preset title</button>
     <button aria-label="Next preset" style="width:40px;height:44px;flex:none;border:0;border-radius:8px;background:#181c18;padding:0;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M7 3l8 7-8 7z" fill="#fff"></path></svg></button>
-    <button aria-label="Save preset" style="width:44px;height:44px;flex:none;border:0;border-radius:8px;background:#292c29;font-size:11px;font-weight:700;padding:0">SAVE</button>
-    <button aria-label="Undo" style="width:44px;height:44px;flex:none;border:0;border-radius:8px;background:#292c29;padding:0;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 7L4 12l5 5M4 12h10a6 6 0 0 1 0 12" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 -4)"></path></svg></button>
-    <button aria-label="Redo" style="width:44px;height:44px;flex:none;border:0;border-radius:8px;background:#292c29;padding:0;display:flex;align-items:center;justify-content:center;opacity:.4"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 7l5 5-5 5M20 12H10a6 6 0 0 0 0 12" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 -4)"></path></svg></button>
   </div>
 
   <!-- Body: grid zone and panel zone are always the same size -->
@@ -2660,7 +2653,15 @@ button{font:inherit;color:inherit;cursor:pointer}
             <span aria-hidden="true" style="font-size:13px;color:#949694">♭</span>
             <span aria-hidden="true" style="flex:1;height:2px;background:#4a4d4a;position:relative"><span style="position:absolute;left:50%;top:-6px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#42fb63"></span></span>
           </button>
-          <button aria-label="Tap tempo, 120 BPM. Hold for Tuner, double tap for Tempo" style="flex:none;width:100%;height:44px;border:0;border-radius:8px;background:#292c29;padding:0;display:flex;align-items:center;justify-content:center;gap:8px"><span style="font-size:11px;font-weight:700;letter-spacing:.08em;color:#949694">TAP</span><span style="font-size:15px;font-weight:700">120</span><span style="font-size:11px;color:#949694">BPM</span></button>
+          <div style="flex:none;width:100%;height:44px;display:flex;gap:6px">
+            <button aria-label="Tap tempo, 120 BPM. Hold for Tuner, double tap for Tempo" style="flex:1;min-width:0;height:44px;border:0;border-radius:8px;background:#292c29;padding:0;display:flex;align-items:center;justify-content:center;gap:8px"><span style="font-size:11px;font-weight:700;letter-spacing:.08em;color:#949694">TAP</span><span style="font-size:15px;font-weight:700">120</span><span style="font-size:11px;color:#949694">BPM</span></button>
+            <button aria-label="Footswitch type: Stomp. Tap to switch" style="width:44px;height:44px;flex:none;border:0;border-radius:8px;background:#181c18;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px">
+              
+              
+              <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="#42fb63" stroke-width="2"></circle><circle cx="10" cy="10" r="2.5" fill="#42fb63"></circle></svg>
+              <span style="font-size:8px;font-weight:700;letter-spacing:.04em;color:#949694">STOMP</span>
+            </button>
+          </div>
           <div style="display:grid;grid-template-columns:repeat(4,89px);grid-auto-rows:89px;gap:6px;justify-content:center">
             
               <button aria-label="Stomp A, Opto Comp" style="width:89px;height:89px;min-width:0;box-sizing:border-box;border:0;border-radius:9px;background:#181c18;color:#fff;position:relative;padding:0;overflow:hidden;text-align:left;font-size:13px;font-weight:500">
@@ -2741,7 +2742,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   
   
 
-  <!-- Mode popover under the rotating header button -->
+  <!-- Mode popover beside the rotating type button in the Gig panel -->
   
   
   

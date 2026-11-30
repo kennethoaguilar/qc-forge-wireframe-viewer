@@ -13,14 +13,14 @@ th{font-size:10px;letter-spacing:.05em;color:#949694}
       <tr><td>Device pill</td><td>Header</td><td>Panel takeover: Devices</td></tr>
       <tr><td>TAP bar</td><td>Gig panel</td><td>Tap tempo; hold → Tuner, double tap → Tempo (inverted by Swap Tempo and Tuner)</td></tr>
       <tr><td>Tuner line</td><td>Gig panel</td><td>Full-screen Tuner; the large note view exists only in that overlay</td></tr>
-      <tr><td>Type switch (one rotating button)</td><td>Header</td><td>Cycles PRESET, SCENE, STOMP; the 8 tiles change. Placement resolved.</td></tr>
-      <tr><td>Menu (3 dots)</td><td>Header</td><td>Full-screen Menu: APP, FILE, DEVICE, QUAD CORTEX, SUPPORT</td></tr>
-      <tr><td>I/O</td><td>Header</td><td>Full-screen I/O (overview, panes) and Global EQ</td></tr>
+      <tr><td>Type switch (one rotating button)</td><td>Gig panel, right of TAP</td><td>Cycles PRESET, SCENE, STOMP; the 8 tiles change. Placement resolved.</td></tr>
+      <tr><td>Menu (3 dots)</td><td>Header, rightmost</td><td>Full-screen Menu: APP, FILE, DEVICE, QUAD CORTEX, SUPPORT</td></tr>
+      <tr><td>I/O</td><td>Swipe-down / Menu → DEVICE → I/O</td><td>Full-screen I/O (overview, panes) and Global EQ; no header I/O button</td></tr>
       <tr><td>Parameter toggle (vertical pill)</td><td>Editor tile</td><td>phone-l 17x36, iPad 34x72 (phone-p 22x46)</td></tr>
       <tr><td>Scene badge</td><td>Preset bar</td><td>Popover under the badge</td></tr>
       <tr><td>Preset name</td><td>Preset bar</td><td>Full-screen Directory</td></tr>
       <tr><td>Prev / next arrows</td><td>Preset bar, around the title</td><td>Previous and next preset (placement resolved)</td></tr>
-      <tr><td>SAVE, UNDO, REDO</td><td>Preset bar</td><td>Immediate</td></tr>
+      <tr><td>SAVE, UNDO, REDO</td><td>Header, after device pill</td><td>Immediate; preset bar keeps only the scene letter, title and arrows</td></tr>
       <tr><td>Empty span +</td><td>Grid</td><td>Full-screen Add Device browser (categories, then devices)</td></tr>
       <tr><td>Filled span</td><td>Grid</td><td>Editor replaces the Gig view</td></tr>
       <tr><td>Split / Mix token</td><td>Gutter</td><td>Splitter or Mixer editor replaces the Gig view</td></tr>
@@ -29,7 +29,7 @@ th{font-size:10px;letter-spacing:.05em;color:#949694}
       <tr><td>Master Volume</td><td>Menu</td><td>Panel takeover; knob on QC, +/- on mini (Settings and Outputs)</td></tr>
       <tr><th colspan="3">GESTURE STATES · board cues in Main</th></tr>
       <tr><td>bypass</td><td>Grid + panel</td><td>Double-tap toggles bypass; the tile dims and the panel says the signal passes through</td></tr>
-      <tr><td>mode-menu</td><td>Header popover</td><td>Mode popover under the rotating type button: PRESET / SCENE / STOMP</td></tr>
+      <tr><td>mode-menu</td><td>Gig-panel popover</td><td>Mode popover beside the rotating type button: PRESET / SCENE / STOMP</td></tr>
       <tr><td>empty-hold</td><td>Grid + panel</td><td>Hold an empty span: it lights green and the chooser offers Add Device, Splitter or Mixer</td></tr>
       <tr><td>split-drag</td><td>Grid + panel</td><td>Split token lifted; highlighted gutters show valid drops, Mix stays right of Split</td></tr>
       <tr><td>scroll-edge</td><td>Grid + panel</td><td>Drag within 28 px of a strip edge: edge bands and a dragged tile cue auto-scroll</td></tr>
@@ -45,7 +45,7 @@ th{font-size:10px;letter-spacing:.05em;color:#949694}
       <li>Parameter encoders: A to H on the Quad Cortex, only C and D (focus) on the mini; editor tiles carry that tag.</li>
       <li>Master volume: knob on the Quad Cortex; +/- in 5% steps with double-press − to mute on the mini (Settings and Outputs).</li>
       <li>Mini I/O: TRS Type-A MIDI instead of DIN, class-compliant USB-C 8 in / 8 out, 1/8 in headphones, shared TRS FX send/return, Expression 2 routed over MIDI. Power &amp; Locking (LOCK / CANCEL / SHUT DOWN / REBOOT / BE RIGHT BACK) needs an active unit.</li>
-      <li>The type switch is one rotating button in the header (PRESET, SCENE, STOMP); it rotates the 8 squares in the Gig panel. No pages, no separate mini mode.</li>
+      <li>The type switch is one rotating button in the Gig panel, right of TAP (PRESET, SCENE, STOMP); it rotates the 8 squares. No pages, no separate mini mode.</li>
       <li>Toggles: vertical pill 17x36 on phone-l, 34x72 on iPad (22x46 on phone-p).</li>
       <li>Same CorOS Grid, 4 lanes by 8 spans; no assumption about the mini's unpublished display resolution.</li>
     </ul>
